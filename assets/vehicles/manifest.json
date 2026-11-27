@@ -1,0 +1,947 @@
+{
+  "version": 1,
+  "coordinateFrame": {
+    "forwardAxis": "+X",
+    "upAxis": "+Y",
+    "rightAxis": "+Z",
+    "driverSide": "-Z",
+    "kerbSide": "+Z",
+    "units": "metres"
+  },
+  "paintMaterial": "PaintBody",
+  "vehicles": {
+    "compact": {
+      "id": "compact",
+      "file": "./assets/vehicles/compact.glb",
+      "class": "hatch",
+      "label": "Sunbreak Compact 5-Door",
+      "sizeKB": 431.6,
+      "forwardAxis": "+X",
+      "upAxis": "+Y",
+      "rightAxis": "+Z",
+      "paintMaterial": "PaintBody",
+      "tintable": true,
+      "dims": {
+        "L": 4.29,
+        "W": 1.78,
+        "H": 1.53,
+        "wheelbase": 2.58,
+        "wheelRadius": 0.32,
+        "trackHalfWidth": 0.793,
+        "frontAxleX": 1.32,
+        "rearAxleX": -1.26
+      },
+      "doorHinge": {
+        "fl": [
+          1.04,
+          0.61,
+          -0.89
+        ],
+        "fr": [
+          1.04,
+          0.61,
+          0.89
+        ],
+        "doorLength": 1.14,
+        "beltZ": 0.99
+      },
+      "seatOffset": [
+        -0.04,
+        0.45,
+        -0.37
+      ],
+      "steeringWheel": [
+        0.57,
+        0.9,
+        -0.37
+      ],
+      "nodes": [
+        "body",
+        "glass_windscreen",
+        "glass_windows",
+        "interior",
+        "steering_wheel",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "door_fl",
+        "door_fr",
+        "headlight_l",
+        "headlight_r",
+        "taillight_l",
+        "taillight_r"
+      ],
+      "driverSeat": [
+        -0.04,
+        0.45,
+        -0.37
+      ]
+    },
+    "coupe": {
+      "id": "coupe",
+      "file": "./assets/vehicles/coupe.glb",
+      "class": "sedan",
+      "label": "Sunbreak GT Coupe",
+      "sizeKB": 430.1,
+      "forwardAxis": "+X",
+      "upAxis": "+Y",
+      "rightAxis": "+Z",
+      "paintMaterial": "PaintBody",
+      "tintable": true,
+      "dims": {
+        "L": 4.66,
+        "W": 1.86,
+        "H": 1.38,
+        "wheelbase": 2.76,
+        "wheelRadius": 0.34,
+        "trackHalfWidth": 0.82,
+        "frontAxleX": 1.4,
+        "rearAxleX": -1.36
+      },
+      "doorHinge": {
+        "fl": [
+          0.9,
+          0.575,
+          -0.93
+        ],
+        "fr": [
+          0.9,
+          0.575,
+          0.93
+        ],
+        "doorLength": 1.34,
+        "beltZ": 0.94
+      },
+      "seatOffset": [
+        -0.18,
+        0.43,
+        -0.37
+      ],
+      "steeringWheel": [
+        0.43,
+        0.85,
+        -0.37
+      ],
+      "nodes": [
+        "body",
+        "glass_windscreen",
+        "glass_windows",
+        "interior",
+        "steering_wheel",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "door_fl",
+        "door_fr",
+        "headlight_l",
+        "headlight_r",
+        "taillight_l",
+        "taillight_r"
+      ],
+      "driverSeat": [
+        -0.18,
+        0.43,
+        -0.37
+      ]
+    },
+    "sedan": {
+      "id": "sedan",
+      "file": "./assets/vehicles/sedan.glb",
+      "class": "sedan",
+      "label": "Meridian Executive Sedan",
+      "sizeKB": 431.1,
+      "forwardAxis": "+X",
+      "upAxis": "+Y",
+      "rightAxis": "+Z",
+      "paintMaterial": "PaintBody",
+      "tintable": true,
+      "dims": {
+        "L": 4.87,
+        "W": 1.85,
+        "H": 1.47,
+        "wheelbase": 2.78,
+        "wheelRadius": 0.34,
+        "trackHalfWidth": 0.819,
+        "frontAxleX": 1.42,
+        "rearAxleX": -1.36
+      },
+      "doorHinge": {
+        "fl": [
+          1.1,
+          0.61,
+          -0.925
+        ],
+        "fr": [
+          1.1,
+          0.61,
+          0.925
+        ],
+        "doorLength": 1.2,
+        "beltZ": 0.99
+      },
+      "seatOffset": [
+        -0.05,
+        0.45,
+        -0.37
+      ],
+      "steeringWheel": [
+        0.63,
+        0.9,
+        -0.37
+      ],
+      "nodes": [
+        "body",
+        "glass_windscreen",
+        "glass_windows",
+        "interior",
+        "steering_wheel",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "door_fl",
+        "door_fr",
+        "headlight_l",
+        "headlight_r",
+        "taillight_l",
+        "taillight_r"
+      ],
+      "driverSeat": [
+        -0.05,
+        0.45,
+        -0.37
+      ]
+    },
+    "sports": {
+      "id": "sports",
+      "file": "./assets/vehicles/sports.glb",
+      "class": "sport",
+      "label": "Nightjar Coastal Supercar",
+      "sizeKB": 442.6,
+      "forwardAxis": "+X",
+      "upAxis": "+Y",
+      "rightAxis": "+Z",
+      "paintMaterial": "PaintBody",
+      "tintable": true,
+      "dims": {
+        "L": 4.55,
+        "W": 1.96,
+        "H": 1.27,
+        "wheelbase": 2.68,
+        "wheelRadius": 0.34,
+        "trackHalfWidth": 0.852,
+        "frontAxleX": 1.36,
+        "rearAxleX": -1.32
+      },
+      "doorHinge": {
+        "fl": [
+          0.94,
+          0.525,
+          -0.98
+        ],
+        "fr": [
+          0.94,
+          0.525,
+          0.98
+        ],
+        "doorLength": 1.36,
+        "beltZ": 0.88
+      },
+      "seatOffset": [
+        -0.32,
+        0.39,
+        -0.38
+      ],
+      "steeringWheel": [
+        0.47,
+        0.79,
+        -0.38
+      ],
+      "nodes": [
+        "body",
+        "glass_windscreen",
+        "glass_windows",
+        "interior",
+        "steering_wheel",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "door_fl",
+        "door_fr",
+        "headlight_l",
+        "headlight_r",
+        "taillight_l",
+        "taillight_r"
+      ],
+      "driverSeat": [
+        -0.32,
+        0.39,
+        -0.38
+      ]
+    },
+    "offroad": {
+      "id": "offroad",
+      "file": "./assets/vehicles/offroad.glb",
+      "class": "suv",
+      "label": "Calusa 4x4 Overland SUV",
+      "sizeKB": 443.9,
+      "forwardAxis": "+X",
+      "upAxis": "+Y",
+      "rightAxis": "+Z",
+      "paintMaterial": "PaintBody",
+      "tintable": true,
+      "dims": {
+        "L": 4.97,
+        "W": 1.98,
+        "H": 1.82,
+        "wheelbase": 2.92,
+        "wheelRadius": 0.4,
+        "trackHalfWidth": 0.867,
+        "frontAxleX": 1.48,
+        "rearAxleX": -1.44
+      },
+      "doorHinge": {
+        "fl": [
+          1.0,
+          0.775,
+          -0.99
+        ],
+        "fr": [
+          1.0,
+          0.775,
+          0.99
+        ],
+        "doorLength": 1.16,
+        "beltZ": 1.2
+      },
+      "seatOffset": [
+        -0.05,
+        0.57,
+        -0.41
+      ],
+      "steeringWheel": [
+        0.53,
+        1.11,
+        -0.41
+      ],
+      "nodes": [
+        "body",
+        "glass_windscreen",
+        "glass_windows",
+        "interior",
+        "steering_wheel",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "door_fl",
+        "door_fr",
+        "headlight_l",
+        "headlight_r",
+        "taillight_l",
+        "taillight_r"
+      ],
+      "driverSeat": [
+        -0.05,
+        0.57,
+        -0.41
+      ]
+    },
+    "minivan": {
+      "id": "minivan",
+      "file": "./assets/vehicles/minivan.glb",
+      "class": "van",
+      "label": "Sunbreak Coastal Minivan",
+      "sizeKB": 431.1,
+      "forwardAxis": "+X",
+      "upAxis": "+Y",
+      "rightAxis": "+Z",
+      "paintMaterial": "PaintBody",
+      "tintable": true,
+      "dims": {
+        "L": 5.12,
+        "W": 1.96,
+        "H": 1.87,
+        "wheelbase": 3.06,
+        "wheelRadius": 0.36,
+        "trackHalfWidth": 0.874,
+        "frontAxleX": 1.56,
+        "rearAxleX": -1.5
+      },
+      "doorHinge": {
+        "fl": [
+          1.12,
+          0.7,
+          -0.98
+        ],
+        "fr": [
+          1.12,
+          0.7,
+          0.98
+        ],
+        "doorLength": 1.1,
+        "beltZ": 1.14
+      },
+      "seatOffset": [
+        0.26,
+        0.48,
+        -0.44
+      ],
+      "steeringWheel": [
+        0.65,
+        1.05,
+        -0.44
+      ],
+      "nodes": [
+        "body",
+        "glass_windscreen",
+        "glass_windows",
+        "interior",
+        "steering_wheel",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "door_fl",
+        "door_fr",
+        "headlight_l",
+        "headlight_r",
+        "taillight_l",
+        "taillight_r"
+      ],
+      "driverSeat": [
+        0.26,
+        0.48,
+        -0.44
+      ]
+    },
+    "police_cruiser": {
+      "id": "police_cruiser",
+      "file": "./assets/vehicles/police_cruiser.glb",
+      "class": "police",
+      "label": "SUNBREAK PD Police Interceptor",
+      "sizeKB": 609.1,
+      "forwardAxis": "+X",
+      "upAxis": "+Y",
+      "rightAxis": "+Z",
+      "paintMaterial": "PaintBody",
+      "tintable": false,
+      "dims": {
+        "L": 4.9,
+        "W": 1.88,
+        "H": 1.61,
+        "wheelbase": 2.8,
+        "wheelRadius": 0.35,
+        "trackHalfWidth": 0.83,
+        "frontAxleX": 1.44,
+        "rearAxleX": -1.36
+      },
+      "doorHinge": {
+        "fl": [
+          1.1,
+          0.615,
+          -0.94
+        ],
+        "fr": [
+          1.1,
+          0.615,
+          0.94
+        ],
+        "doorLength": 1.2,
+        "beltZ": 1.0
+      },
+      "seatOffset": [
+        -0.05,
+        0.45,
+        -0.38
+      ],
+      "steeringWheel": [
+        0.63,
+        0.91,
+        -0.38
+      ],
+      "nodes": [
+        "body",
+        "glass_windscreen",
+        "glass_windows",
+        "interior",
+        "steering_wheel",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "door_fl",
+        "door_fr",
+        "headlight_l",
+        "headlight_r",
+        "taillight_l",
+        "taillight_r",
+        "lightbar_red",
+        "lightbar_blue",
+        "lightbar_clear",
+        "lightbar_amber"
+      ],
+      "driverSeat": [
+        -0.05,
+        0.45,
+        -0.38
+      ]
+    },
+    "motorcycle": {
+      "id": "motorcycle",
+      "file": "./assets/vehicles/motorcycle.glb",
+      "class": "motorcycle",
+      "label": "Sunbreak Coastal Superbike",
+      "sizeKB": 86.2,
+      "forwardAxis": "+X",
+      "upAxis": "+Y",
+      "rightAxis": "+Z",
+      "paintMaterial": "PaintBody",
+      "tintable": true,
+      "dims": {
+        "L": 2.08,
+        "W": 0.74,
+        "H": 1.18,
+        "wheelbase": 1.44,
+        "wheelRadius": 0.31,
+        "frontAxleX": 0.74,
+        "rearAxleX": -0.7
+      },
+      "riderAnchors": {
+        "seat": [
+          -0.3,
+          0.895,
+          0.0
+        ],
+        "pegsL": [
+          -0.19,
+          0.335,
+          -0.25
+        ],
+        "pegsR": [
+          -0.19,
+          0.335,
+          0.25
+        ],
+        "gripsL": [
+          0.335,
+          1.08,
+          -0.3
+        ],
+        "gripsR": [
+          0.335,
+          1.08,
+          0.3
+        ],
+        "steeringHead": [
+          0.43,
+          0.95,
+          0.0
+        ],
+        "steeringAxis": [
+          -0.434,
+          0.901,
+          0.0
+        ],
+        "kickstandPivot": [
+          -0.05,
+          0.3,
+          -0.13
+        ]
+      },
+      "nodes": [
+        "body",
+        "fork",
+        "wheel_f",
+        "wheel_r",
+        "kickstand",
+        "headlight",
+        "taillight"
+      ],
+      "driverSeat": [
+        -0.3,
+        0.895,
+        0.0
+      ]
+    },
+    "ebike": {
+      "id": "ebike",
+      "file": "./assets/vehicles/ebike.glb",
+      "class": "bicycle",
+      "label": "Sunbreak Delivery E-Bike",
+      "sizeKB": 110.0,
+      "forwardAxis": "+X",
+      "upAxis": "+Y",
+      "rightAxis": "+Z",
+      "paintMaterial": "PaintBody",
+      "tintable": true,
+      "dims": {
+        "L": 1.84,
+        "W": 0.62,
+        "H": 1.2,
+        "wheelbase": 1.18,
+        "wheelRadius": 0.33,
+        "frontAxleX": 0.62,
+        "rearAxleX": -0.56
+      },
+      "riderAnchors": {
+        "seat": [
+          -0.27,
+          0.9,
+          0.0
+        ],
+        "gripsL": [
+          0.27,
+          1.08,
+          -0.27
+        ],
+        "gripsR": [
+          0.27,
+          1.08,
+          0.27
+        ],
+        "crankPivot": [
+          -0.05,
+          0.3,
+          0.0
+        ],
+        "crankRadius": 0.17,
+        "steeringHead": [
+          0.38,
+          0.88,
+          0.0
+        ]
+      },
+      "nodes": [
+        "body",
+        "fork",
+        "wheel_f",
+        "wheel_r",
+        "crank",
+        "delivery_box",
+        "headlight",
+        "taillight"
+      ],
+      "driverSeat": [
+        -0.27,
+        0.9,
+        0.0
+      ]
+    },
+    "city_bus": {
+      "id": "city_bus",
+      "file": "./assets/vehicles/city_bus.glb",
+      "class": "bus",
+      "label": "Sunbreak Metro Low-Floor Transit Bus",
+      "sizeKB": 311.8,
+      "forwardAxis": "+X",
+      "upAxis": "+Y",
+      "rightAxis": "+Z",
+      "paintMaterial": "PaintBody",
+      "tintable": false,
+      "dims": {
+        "L": 12.2,
+        "W": 2.59,
+        "H": 3.2,
+        "wheelbase": 7.14,
+        "wheelRadius": 0.49,
+        "trackHalfWidth": 1.075,
+        "frontAxleX": 3.3,
+        "rearAxleX": -3.84,
+        "lowFloorY": 0.37,
+        "rearFloorY": 0.75
+      },
+      "doorHinge": {
+        "frontCenterX": 5.02,
+        "rearCenterX": -2.5,
+        "doorWidth": 1.2,
+        "kerbZ": 1.295
+      },
+      "seatOffset": [
+        4.98,
+        1.12,
+        -0.7
+      ],
+      "steeringWheel": [
+        5.36,
+        1.18,
+        -0.7
+      ],
+      "nodes": [
+        "body",
+        "glass_windscreen",
+        "glass_windows",
+        "interior",
+        "steering_wheel",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "door_front_f",
+        "door_front_r",
+        "door_rear_f",
+        "door_rear_r",
+        "led_front",
+        "led_side",
+        "led_rear",
+        "headlight_l",
+        "headlight_r",
+        "taillight_l",
+        "taillight_r"
+      ],
+      "driverSeat": [
+        4.98,
+        1.12,
+        -0.7
+      ]
+    },
+    "ambulance": {
+      "id": "ambulance",
+      "file": "./assets/vehicles/ambulance.glb",
+      "class": "van",
+      "label": "Sunbreak Coastal EMS Ambulance",
+      "sizeKB": 484.0,
+      "forwardAxis": "+X",
+      "upAxis": "+Y",
+      "rightAxis": "+Z",
+      "paintMaterial": "PaintBody",
+      "tintable": false,
+      "dims": {
+        "L": 6.1,
+        "W": 2.26,
+        "H": 2.68,
+        "wheelbase": 3.7,
+        "wheelRadius": 0.39,
+        "trackHalfWidth": 0.94,
+        "frontAxleX": 1.92,
+        "rearAxleX": -1.78
+      },
+      "doorHinge": {
+        "fl": [
+          1.62,
+          0.79,
+          -1.02
+        ],
+        "fr": [
+          1.62,
+          0.79,
+          1.02
+        ],
+        "doorLength": 1.18,
+        "beltZ": 1.24
+      },
+      "seatOffset": [
+        0.94,
+        0.76,
+        -0.46
+      ],
+      "steeringWheel": [
+        1.19,
+        1.19,
+        -0.46
+      ],
+      "nodes": [
+        "body",
+        "glass_windscreen",
+        "glass_windows",
+        "interior",
+        "steering_wheel",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "door_fl",
+        "door_fr",
+        "headlight_l",
+        "headlight_r",
+        "taillight_l",
+        "taillight_r",
+        "lightbar_red",
+        "lightbar_clear",
+        "lightbar_amber"
+      ],
+      "driverSeat": [
+        0.94,
+        0.76,
+        -0.46
+      ]
+    },
+    "fire_truck": {
+      "id": "fire_truck",
+      "file": "./assets/vehicles/fire_truck.glb",
+      "class": "truck",
+      "label": "Sunbreak Fire Rescue Pumper Engine",
+      "sizeKB": 535.6,
+      "forwardAxis": "+X",
+      "upAxis": "+Y",
+      "rightAxis": "+Z",
+      "paintMaterial": "PaintBody",
+      "tintable": false,
+      "dims": {
+        "L": 8.4,
+        "W": 2.48,
+        "H": 2.98,
+        "wheelbase": 4.6,
+        "wheelRadius": 0.48,
+        "trackHalfWidth": 1.04,
+        "frontAxleX": 2.58,
+        "rearAxleX": -2.02,
+        "pumpOutletY": 0.78
+      },
+      "doorHinge": {
+        "fl": [
+          3.82,
+          1.01,
+          -1.24
+        ],
+        "fr": [
+          3.82,
+          1.01,
+          1.24
+        ],
+        "doorLength": 1.16,
+        "beltZ": 1.56
+      },
+      "seatOffset": [
+        3.04,
+        1.02,
+        -0.56
+      ],
+      "steeringWheel": [
+        3.41,
+        1.55,
+        -0.56
+      ],
+      "nodes": [
+        "body",
+        "glass_windscreen",
+        "glass_windows",
+        "interior",
+        "steering_wheel",
+        "wheel_fl",
+        "wheel_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "door_fl",
+        "door_fr",
+        "headlight_l",
+        "headlight_r",
+        "taillight_l",
+        "taillight_r",
+        "lightbar_red",
+        "lightbar_clear",
+        "lightbar_amber"
+      ],
+      "driverSeat": [
+        3.04,
+        1.02,
+        -0.56
+      ]
+    },
+    "helicopter": {
+      "id": "helicopter",
+      "file": "./assets/vehicles/helicopter.glb",
+      "class": "helicopter",
+      "label": "SUNBREAK Air Unit Utility Helicopter",
+      "sizeKB": 406.6,
+      "forwardAxis": "+X",
+      "upAxis": "+Y",
+      "rightAxis": "+Z",
+      "paintMaterial": "PaintBody",
+      "tintable": false,
+      "dims": {
+        "L": 10.93,
+        "W": 2.17,
+        "H": 3.26,
+        "fuselageNoseX": 3.35,
+        "fuselageTailX": -7.58,
+        "mainRotorRadius": 5.345,
+        "tailRotorRadius": 0.93,
+        "skidHalfSpan": 1.085
+      },
+      "rotors": {
+        "mainHub": [
+          0.0,
+          3.14,
+          0.0
+        ],
+        "mainAxis": "+Y",
+        "tailHub": [
+          -6.25,
+          1.98,
+          0.42
+        ],
+        "tailAxis": "+Z"
+      },
+      "doorHinge": {
+        "fl": [
+          1.85,
+          1.36,
+          -0.79
+        ],
+        "fr": [
+          1.85,
+          1.36,
+          0.79
+        ],
+        "doorLength": 1.6
+      },
+      "seatOffset": [
+        1.02,
+        1.1,
+        0.4
+      ],
+      "rocketPods": {
+        "left": [
+          -1.0,
+          0.62,
+          -1.27
+        ],
+        "right": [
+          -1.0,
+          0.62,
+          1.27
+        ],
+        "tubeRadius": 0.17,
+        "length": 1.32
+      },
+      "nodes": [
+        "body",
+        "glass_windscreen",
+        "glass_windows",
+        "interior",
+        "door_fl",
+        "door_fr",
+        "skids",
+        "rotor_main",
+        "rotor_tail",
+        "spotlight",
+        "rocket_pod_l",
+        "rocket_pod_r"
+      ],
+      "driverSeat": [
+        1.02,
+        1.1,
+        0.4
+      ]
+    }
+  },
+  "trafficClasses": [
+    "compact",
+    "coupe",
+    "sedan",
+    "sports",
+    "offroad",
+    "minivan",
+    "motorcycle",
+    "ebike"
+  ],
+  "emergencyClasses": [
+    "police_cruiser",
+    "ambulance",
+    "fire_truck"
+  ]
+}

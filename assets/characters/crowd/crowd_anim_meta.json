@@ -1,0 +1,248 @@
+{
+  "format": "RGBA16F",
+  "dtype": "float16",
+  "textureFile": "crowd/crowd_anim.bin",
+  "sizeBytes": 959904,
+  "width": 303,
+  "height": 396,
+  "boneCount": 22,
+  "rowsPerBone": 3,
+  "rowsPerChar": 66,
+  "bones": [
+    "hips",
+    "spine",
+    "chest",
+    "chest2",
+    "neck",
+    "head",
+    "clavicle_l",
+    "upper_arm_l",
+    "forearm_l",
+    "hand_l",
+    "clavicle_r",
+    "upper_arm_r",
+    "forearm_r",
+    "hand_r",
+    "thigh_l",
+    "shin_l",
+    "foot_l",
+    "toe_l",
+    "thigh_r",
+    "shin_r",
+    "foot_r",
+    "toe_r"
+  ],
+  "vertexColorEncoding": {
+    "r": "topTintMask",
+    "g": "bottomTintMask",
+    "b": "hairTintMask",
+    "a": "bakedAO"
+  },
+  "chars": [
+    {
+      "index": 0,
+      "id": "ped_01",
+      "rowBase": 0
+    },
+    {
+      "index": 1,
+      "id": "ped_02",
+      "rowBase": 66
+    },
+    {
+      "index": 2,
+      "id": "ped_03",
+      "rowBase": 132
+    },
+    {
+      "index": 3,
+      "id": "ped_04",
+      "rowBase": 198
+    },
+    {
+      "index": 4,
+      "id": "ped_05",
+      "rowBase": 264
+    },
+    {
+      "index": 5,
+      "id": "ped_06",
+      "rowBase": 330
+    }
+  ],
+  "clips": {
+    "idle": {
+      "startCol": 0,
+      "frameCount": 41,
+      "totalCols": 42,
+      "fps": 20.0,
+      "duration": 2.0333,
+      "loop": true,
+      "capturedSpeed": 0.007
+    },
+    "walk": {
+      "startCol": 42,
+      "frameCount": 38,
+      "totalCols": 39,
+      "fps": 30.0,
+      "duration": 1.2667,
+      "loop": true,
+      "capturedSpeed": 1.45
+    },
+    "jog": {
+      "startCol": 81,
+      "frameCount": 26,
+      "totalCols": 27,
+      "fps": 30.0,
+      "duration": 0.8667,
+      "loop": true,
+      "capturedSpeed": 3.6
+    },
+    "panic_run": {
+      "startCol": 108,
+      "frameCount": 23,
+      "totalCols": 24,
+      "fps": 30.0,
+      "duration": 0.7667,
+      "loop": true,
+      "capturedSpeed": 4.6
+    },
+    "duck": {
+      "startCol": 132,
+      "frameCount": 46,
+      "totalCols": 47,
+      "fps": 30.0,
+      "duration": 1.5333,
+      "loop": true,
+      "capturedSpeed": 0.132
+    },
+    "cower": {
+      "startCol": 179,
+      "frameCount": 46,
+      "totalCols": 47,
+      "fps": 30.0,
+      "duration": 1.5333,
+      "loop": true,
+      "capturedSpeed": 0.132
+    },
+    "hit_fall": {
+      "startCol": 226,
+      "frameCount": 41,
+      "totalCols": 42,
+      "fps": 30.0,
+      "duration": 1.3667,
+      "loop": false,
+      "capturedSpeed": 0.209
+    },
+    "seated": {
+      "startCol": 268,
+      "frameCount": 34,
+      "totalCols": 35,
+      "fps": 20.0,
+      "duration": 1.7,
+      "loop": true,
+      "capturedSpeed": 0.024
+    }
+  },
+  "lods": {
+    "near": {
+      "file": "crowd/crowd_near.glb",
+      "sizeBytes": 3578528,
+      "maxBoneInfluences": 4,
+      "meshes": {
+        "ped_01": {
+          "vertices": 5659,
+          "triangles": 11588
+        },
+        "ped_02": {
+          "vertices": 8932,
+          "triangles": 16880
+        },
+        "ped_03": {
+          "vertices": 5915,
+          "triangles": 13077
+        },
+        "ped_04": {
+          "vertices": 9790,
+          "triangles": 19401
+        },
+        "ped_05": {
+          "vertices": 7034,
+          "triangles": 14649
+        },
+        "ped_06": {
+          "vertices": 7384,
+          "triangles": 15078
+        }
+      },
+      "maxDistanceMeters": 20.0
+    },
+    "mid": {
+      "file": "crowd/crowd_mid.glb",
+      "sizeBytes": 1415928,
+      "maxBoneInfluences": 2,
+      "meshes": {
+        "ped_01": {
+          "vertices": 1932,
+          "triangles": 4094
+        },
+        "ped_02": {
+          "vertices": 3829,
+          "triangles": 8172
+        },
+        "ped_03": {
+          "vertices": 2068,
+          "triangles": 4819
+        },
+        "ped_04": {
+          "vertices": 3830,
+          "triangles": 8196
+        },
+        "ped_05": {
+          "vertices": 2558,
+          "triangles": 5681
+        },
+        "ped_06": {
+          "vertices": 3306,
+          "triangles": 6959
+        }
+      },
+      "maxDistanceMeters": 62.0,
+      "clusterMeters": 0.04
+    },
+    "far": {
+      "file": "crowd/crowd_far.glb",
+      "sizeBytes": 407500,
+      "maxBoneInfluences": 1,
+      "meshes": {
+        "ped_01": {
+          "vertices": 533,
+          "triangles": 1156
+        },
+        "ped_02": {
+          "vertices": 1036,
+          "triangles": 2632
+        },
+        "ped_03": {
+          "vertices": 555,
+          "triangles": 1331
+        },
+        "ped_04": {
+          "vertices": 1048,
+          "triangles": 2346
+        },
+        "ped_05": {
+          "vertices": 715,
+          "triangles": 1747
+        },
+        "ped_06": {
+          "vertices": 1022,
+          "triangles": 2317
+        }
+      },
+      "maxDistanceMeters": 235.0,
+      "clusterMeters": 0.085,
+      "shadowCasterMaxDistanceMeters": 62.0
+    }
+  }
+}

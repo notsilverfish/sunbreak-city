@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SUNBREAK — Third-Party Credits &amp; Licences</title>
+    <style>
+      body {
+        background: #0d1016;
+        color: #e6eaf0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif;
+        line-height: 1.6;
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 40px 24px 80px;
+      }
+      h1 {
+        letter-spacing: 0.14em;
+        color: #f5a623;
+        margin-bottom: 8px;
+      }
+      h2 {
+        margin-top: 36px;
+        border-bottom: 1px solid #262e3d;
+        padding-bottom: 6px;
+        color: #fff;
+      }
+      a {
+        color: #63c5ff;
+      }
+      code {
+        background: #171d28;
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 0.88em;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 8px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 14px 0 20px;
+        font-size: 0.9rem;
+      }
+      th,
+      td {
+        border: 1px solid #222a38;
+        padding: 8px 10px;
+        text-align: left;
+      }
+      th {
+        background: #151b26;
+        color: #f5c26b;
+      }
+      tr:nth-child(even) td {
+        background: rgba(255, 255, 255, 0.02);
+      }
+      .note {
+        color: #9ba7b8;
+        font-size: 0.92rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>SUNBREAK</h1>
+    <p class="note">
+      Third-party open datasets, PBR textures, sky HDRIs, open human anatomy, motion capture, and open-source software
+      used to build SUNBREAK.
+    </p>
+
+    <h2>1. City Map &amp; Geographic Data</h2>
+    <ul>
+      <li>
+        <strong>City Road Network, Building Footprints &amp; Points of Interest (<code>map/city.json</code>)</strong> —
+        Derived from OpenStreetMap data. &copy; OpenStreetMap contributors, available under the
+        <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">Open Database License 1.0 (ODbL 1.0)</a>.
+        If you publish a database derived from <code>map/city.json</code>, offer it under the ODbL as well.
+        (<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">openstreetmap.org/copyright</a>)
+      </li>
+    </ul>
+
+    <h2>2. World PBR Surface Textures &amp; Sky HDRIs (Poly Haven — CC0 1.0)</h2>
+    <p class="note">
+      All photographed PBR surface materials and sky dome HDRIs in <code>public/assets/world/</code> are sourced from
+      <a href="https://polyhaven.com/" target="_blank" rel="noopener">Poly Haven</a> under the
+      <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0 Universal</a>
+      public domain dedication:
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th>Asset</th>
+          <th>Poly Haven ID</th>
+          <th>Author(s)</th>
+          <th>License</th>
+          <th>Usage</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Pizzo Pernice (Pure Sky)</td><td><a href="https://polyhaven.com/a/pizzo_pernice_puresky" target="_blank" rel="noopener"><code>pizzo_pernice_puresky</code></a></td><td>Andreas Mischok, Jarod Guest</td><td>CC0 1.0</td><td>Midday coastal sky dome &amp; IBL (<code>day_sky.hdr</code>)</td></tr>
+        <tr><td>Qwantani Sunset (Pure Sky)</td><td><a href="https://polyhaven.com/a/qwantani_sunset_puresky" target="_blank" rel="noopener"><code>qwantani_sunset_puresky</code></a></td><td>Greg Zaal, Jarod Guest</td><td>CC0 1.0</td><td>Golden-hour sunset sky dome (<code>sunset_sky.hdr</code>)</td></tr>
+        <tr><td>Qwantani Night (Pure Sky)</td><td><a href="https://polyhaven.com/a/qwantani_night_puresky" target="_blank" rel="noopener"><code>qwantani_night_puresky</code></a></td><td>Greg Zaal, Jarod Guest</td><td>CC0 1.0</td><td>Clear night sky dome &amp; IBL (<code>night_sky.hdr</code>)</td></tr>
+        <tr><td>White Stucco 02</td><td><a href="https://polyhaven.com/a/white_stucco_02" target="_blank" rel="noopener"><code>white_stucco_02</code></a></td><td>Dimitrios Savva</td><td>CC0 1.0</td><td>Facade layer 0: Art Deco stucco</td></tr>
+        <tr><td>Painted Plaster Wall</td><td><a href="https://polyhaven.com/a/painted_plaster_wall" target="_blank" rel="noopener"><code>painted_plaster_wall</code></a></td><td>Amal Kumar</td><td>CC0 1.0</td><td>Facade layer 1: Smooth architectural render</td></tr>
+        <tr><td>Concrete Wall 005</td><td><a href="https://polyhaven.com/a/concrete_wall_005" target="_blank" rel="noopener"><code>concrete_wall_005</code></a></td><td>Dario Barresi, Dimitrios Savva</td><td>CC0 1.0</td><td>Facade layer 2: Architectural concrete</td></tr>
+        <tr><td>Sandstone Blocks 04</td><td><a href="https://polyhaven.com/a/sandstone_blocks_04" target="_blank" rel="noopener"><code>sandstone_blocks_04</code></a></td><td>Rob Tuytel</td><td>CC0 1.0</td><td>Facade layer 3: Coastal coral/limestone</td></tr>
+        <tr><td>Clay Plaster</td><td><a href="https://polyhaven.com/a/clay_plaster" target="_blank" rel="noopener"><code>clay_plaster</code></a></td><td>Amal Kumar</td><td>CC0 1.0</td><td>Facade layer 4: Warm coastal render</td></tr>
+        <tr><td>Asphalt 02</td><td><a href="https://polyhaven.com/a/asphalt_02" target="_blank" rel="noopener"><code>asphalt_02</code></a></td><td>Rob Tuytel</td><td>CC0 1.0</td><td>Road carriageway asphalt</td></tr>
+        <tr><td>Concrete Pavement 02</td><td><a href="https://polyhaven.com/a/concrete_pavement_02" target="_blank" rel="noopener"><code>concrete_pavement_02</code></a></td><td>Charlotte Baglioni</td><td>CC0 1.0</td><td>City sidewalk pavement</td></tr>
+        <tr><td>Coast Sand 01</td><td><a href="https://polyhaven.com/a/coast_sand_01" target="_blank" rel="noopener"><code>coast_sand_01</code></a></td><td>Rob Tuytel</td><td>CC0 1.0</td><td>Sunbreak Beach coastal sand</td></tr>
+        <tr><td>Grass Ground</td><td><a href="https://polyhaven.com/a/grass_ground" target="_blank" rel="noopener"><code>grass_ground</code></a></td><td>Charlotte Baglioni</td><td>CC0 1.0</td><td>City parks &amp; yards turf</td></tr>
+        <tr><td>Corrugated Iron 02</td><td><a href="https://polyhaven.com/a/corrugated_iron_02" target="_blank" rel="noopener"><code>corrugated_iron_02</code></a></td><td>Jenelle van Heerden, Sergej Majboroda</td><td>CC0 1.0</td><td>Port Calusa warehouse cladding</td></tr>
+        <tr><td>Container Side</td><td><a href="https://polyhaven.com/a/container_side" target="_blank" rel="noopener"><code>container_side</code></a></td><td>Dimitrios Savva</td><td>CC0 1.0</td><td>Port Calusa shipping container steel</td></tr>
+        <tr><td>Bitumen</td><td><a href="https://polyhaven.com/a/bitumen" target="_blank" rel="noopener"><code>bitumen</code></a></td><td>Rob Tuytel</td><td>CC0 1.0</td><td>Commercial and Art Deco roof membranes</td></tr>
+        <tr><td>Palm Tree Bark</td><td><a href="https://polyhaven.com/a/palm_tree_bark" target="_blank" rel="noopener"><code>palm_tree_bark</code></a></td><td>Dimitrios Savva, Rico Cilliers</td><td>CC0 1.0</td><td>Royal and coconut palm ringed trunk bark</td></tr>
+        <tr><td>Metal Plate 02</td><td><a href="https://polyhaven.com/a/metal_plate_02" target="_blank" rel="noopener"><code>metal_plate_02</code></a></td><td>Rob Tuytel</td><td>CC0 1.0</td><td>Cast metal street lamps, railings &amp; signals</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. Open Human Bodies, Clothing, Hair &amp; Motion Capture</h2>
+    <ul>
+      <li>
+        <strong>MakeHuman Base Mesh (<code>hm08</code>), Morph Targets, Rig Definitions &amp; MPFB2 (v2.0.18)</strong> —
+        <a href="https://extensions.blender.org/add-ons/mpfb/" target="_blank" rel="noopener">extensions.blender.org/add-ons/mpfb</a> /
+        <a href="https://github.com/makehumancommunity/mpfb2" target="_blank" rel="noopener">github.com/makehumancommunity/mpfb2</a>.
+        Exported base meshes, morphs, skinning weights, and textures are <strong>CC0 1.0 Universal</strong> under the
+        <a href="https://static.makehumancommunity.org/makehuman/license.html" target="_blank" rel="noopener">MakeHuman Asset License Exception</a>.
+        MPFB2 add-on code is AGPLv3 (used offline as a Blender build tool).
+      </li>
+      <li>
+        <strong>MakeHuman Community Official System Assets (<code>makehuman-data</code> 1.1.1)</strong> —
+        <strong>CC0 1.0 Universal</strong>. Clothing (<code>male_casualsuit01/05/06</code>, <code>male_elegantsuit01</code>,
+        <code>male_worksuit01</code>, <code>female_sportsuit01</code>, <code>female_elegantsuit01</code>,
+        <code>female_casualsuit02</code>, <code>shoes01</code>–<code>06</code>), hair (<code>short01</code>–<code>04</code>,
+        <code>afro01</code>, <code>bob01</code>, <code>long01</code>, <code>ponytail01</code>), eyes, eyebrows, and diverse PBR skin sets.
+      </li>
+      <li>
+        <strong>Carnegie Mellon University (CMU) Graphics Lab Motion Capture Database</strong> —
+        Original source: <a href="http://mocap.cs.cmu.edu/" target="_blank" rel="noopener">mocap.cs.cmu.edu</a>
+        (funded in part by NSF grant <code>EIA-0196217</code>; free for research, educational, and commercial use with acknowledgment to Carnegie Mellon University).
+        BVH conversion by Bruce Hahne (cgspeed, 2010 MotionBuilder-friendly BVH release, mirrored at
+        <a href="https://github.com/una-dinosauria/cmu-mocap" target="_blank" rel="noopener">github.com/una-dinosauria/cmu-mocap</a>).
+      </li>
+    </ul>
+
+    <h2>4. Vehicles, Helicopter &amp; Weapons PBR Materials (Poly Haven — CC0 1.0)</h2>
+    <p class="note">
+      All 13 vehicles, the utility helicopter, all 4 firearms, and fictional liveries (SUNBREAK PD, SUNBREAK AIR UNIT,
+      CALUSA METRO TRANSIT, SUNBREAK EMS, CALUSA FIRE DEPT, SUNBREAK EATS, Nightjar) are original Blender works using these
+      Poly Haven CC0 1.0 materials and verification HDRIs:
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th>Asset</th>
+          <th>Poly Haven ID</th>
+          <th>Author(s)</th>
+          <th>License</th>
+          <th>Usage</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Fabric Leather 02</td><td><a href="https://polyhaven.com/a/fabric_leather_02" target="_blank" rel="noopener"><code>fabric_leather_02</code></a></td><td>Rob Tuytel</td><td>CC0 1.0</td><td>Automotive interior cabin upholstery</td></tr>
+        <tr><td>American Walnut Veneer</td><td><a href="https://polyhaven.com/a/american_walnut_veneer" target="_blank" rel="noopener"><code>american_walnut_veneer</code></a></td><td>Jenelle van Heerden</td><td>CC0 1.0</td><td>Pump shotgun walnut stock &amp; forend</td></tr>
+        <tr><td>Blue Metal Plate</td><td><a href="https://polyhaven.com/a/blue_metal_plate" target="_blank" rel="noopener"><code>blue_metal_plate</code></a></td><td>Rob Tuytel</td><td>CC0 1.0</td><td>Brushed steel micro-roughness on firearms &amp; frames</td></tr>
+        <tr><td>Studio Small 09</td><td><a href="https://polyhaven.com/a/studio_small_09" target="_blank" rel="noopener"><code>studio_small_09</code></a></td><td>Sergej Majboroda</td><td>CC0 1.0</td><td>Offline Blender preview studio lighting</td></tr>
+        <tr><td>Kloofendal 48d Partly Cloudy</td><td><a href="https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky" target="_blank" rel="noopener"><code>kloofendal_48d_partly_cloudy_puresky</code></a></td><td>Greg Zaal, Jarod Guest</td><td>CC0 1.0</td><td>Offline outdoor clearcoat verification HDRI</td></tr>
+      </tbody>
+    </table>
+
+    <h2>5. Audio &amp; Music</h2>
+    <p class="note">
+      All sound effects (vehicles, gearbox DSP, tyre squeal, crashes, sirens, Doppler passing cars, helicopter rotor,
+      gunshots, explosions, footsteps, ocean surf, city ambience), synthesized barks, and all five in-car procedural radio
+      stations are original real-time Web Audio synthesis written for SUNBREAK with zero copyrighted recordings.
+    </p>
+
+    <h2>6. Open-Source Software &amp; Build Tools</h2>
+    <ul>
+      <li><strong>Three.js</strong> — MIT License (<a href="https://threejs.org/" target="_blank" rel="noopener">threejs.org</a>)</li>
+      <li><strong>Vite</strong> — MIT License (<a href="https://vite.dev/" target="_blank" rel="noopener">vite.dev</a>)</li>
+      <li><strong>TypeScript</strong> — Apache-2.0 License (<a href="https://www.typescriptlang.org/" target="_blank" rel="noopener">typescriptlang.org</a>)</li>
+      <li><strong>Playwright</strong> — Apache-2.0 License (<a href="https://playwright.dev/" target="_blank" rel="noopener">playwright.dev</a>) — automated real-browser QA verification</li>
+      <li><strong>Blender 5.2.3 LTS</strong> — GPLv3 (<a href="https://www.blender.org/" target="_blank" rel="noopener">blender.org</a>) — offline 3D modeling, rigging, retargeting &amp; Cycles GPU lightmap baking</li>
+    </ul>
+
+    <p class="note" style="margin-top: 40px;">
+      <a href="./index.html">&larr; Back to SUNBREAK</a>
+    </p>
+  </body>
+</html>

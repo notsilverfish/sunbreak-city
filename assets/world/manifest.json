@@ -1,0 +1,1190 @@
+{
+  "version": 1,
+  "coordinateSystem": {
+    "mapFrame": "ENU (x=east, y=north, z=up)",
+    "renderFrame": "glTF Y-up (x=east, y=up, z=-north)",
+    "uvVFlipped": true,
+    "colorEncoding": "linear_u16"
+  },
+  "build": {
+    "sun": [
+      0.154,
+      -0.5759,
+      0.8029
+    ],
+    "hx": 960.0,
+    "hy": 1560.0,
+    "lm": 2048,
+    "lmWidth": 2048,
+    "lmHeight": 4096,
+    "lmBounds": [
+      -960.0,
+      -1560.0,
+      960.0,
+      1560.0
+    ],
+    "baked": true,
+    "quick": false,
+    "hdrSunU": 0.600708,
+    "hdrSunElevationDeg": 53.13,
+    "sunToSkyRatio": 8.4829,
+    "sunIrradiance": [
+      8.6,
+      8.5,
+      7.7
+    ],
+    "iblIntensity": 1.1
+  },
+  "hdri": {
+    "day": "./assets/world/hdri/day_sky.hdr",
+    "sunset": "./assets/world/hdri/sunset_sky.hdr",
+    "night": "./assets/world/hdri/night_sky.hdr",
+    "sunU": 0.600708,
+    "sunElevationDeg": 53.13
+  },
+  "groundLightmap": {
+    "path": "./assets/world/textures/lightmap_ground.png",
+    "width": 2048,
+    "height": 4096,
+    "hx": 960.0,
+    "hy": 1560.0,
+    "bounds": [
+      -960.0,
+      -1560.0,
+      960.0,
+      1560.0
+    ],
+    "encoding": "linear_rgb8",
+    "channels": "R=sky,G=sunVis,B=bounce",
+    "northUp": true,
+    "bytes": 4785855
+  },
+  "lampMap": {
+    "path": "./assets/world/textures/lamp_map.png",
+    "width": 1024,
+    "height": 2048,
+    "hx": 960.0,
+    "hy": 1560.0,
+    "bounds": [
+      -960.0,
+      -1560.0,
+      960.0,
+      1560.0
+    ],
+    "encoding": "sqrt_linear_rgb8",
+    "northUp": true,
+    "lampCount": 576
+  },
+  "shoreSdf": {
+    "path": "./assets/world/textures/shore_sdf.png",
+    "width": 1024,
+    "height": 2048,
+    "hx": 960.0,
+    "hy": 1560.0,
+    "bounds": [
+      -960.0,
+      -1560.0,
+      960.0,
+      1560.0
+    ],
+    "maxDistMeters": 60.0,
+    "channels": "R=waterDist,G=landDist,B=waterMask",
+    "northUp": true
+  },
+  "signsAtlas": {
+    "path": "./assets/world/textures/signs_atlas.png",
+    "width": 2048,
+    "height": 4096,
+    "rows": 32,
+    "aspect": 16.0,
+    "names": [
+      "LATENCY DINER",
+      "DROPOUT BARBER",
+      "VANISHING GRADIENT BAR",
+      "TOKEN RING PAWN",
+      "HOTEL LUMEN",
+      "CLEAN DATA LAUNDRY",
+      "INFERENCE LOUNGE",
+      "SOFTMAX SMOOTHIES",
+      "FEW-SHOT ESPRESSO",
+      "TOP-K BURGERS",
+      "MERIDIAN BOOKS",
+      "ARGMAX ARCADE",
+      "SAMPLING SEAFOOD",
+      "BEAM SEARCH OPTICS",
+      "THE HALCYON",
+      "VILLA VERANO",
+      "WEIGHTS & BISCUITS",
+      "HYPERPARAM HAIR",
+      "BENCHMARK FURNITURE",
+      "THE CONTEXT WINDOW",
+      "CHAIN OF THOUGHT JEWELRY",
+      "EPOCH MARINE",
+      "CALUSA FREIGHT",
+      "MERIDIAN ONE",
+      "BAYLINE FINANCIAL",
+      "ALIGNMENT PARTNERS",
+      "TOKEN TRUST BANK",
+      "SUNBREAK COFFEE CO.",
+      "CORAL PALM PHARMACY",
+      "TIDEWATER SURF",
+      "PELICAN WAY BAKERY",
+      "MANGROVE RECORDS"
+    ]
+  },
+  "windowInteriors": {
+    "path": "./assets/world/textures/window_interior_atlas.jpg",
+    "width": 2048,
+    "height": 2048,
+    "grid": [
+      4,
+      4
+    ]
+  },
+  "palmFrond": {
+    "rgba": "./assets/world/textures/palm_frond_rgba.png",
+    "normal": "./assets/world/textures/palm_frond_nor.jpg"
+  },
+  "textures": {
+    "wall_0_stucco": {
+      "diffuse": "./assets/world/textures/wall_0_stucco_diff.jpg",
+      "normal": "./assets/world/textures/wall_0_stucco_nor.jpg",
+      "roughness": "./assets/world/textures/wall_0_stucco_rough.jpg"
+    },
+    "wall_1_render": {
+      "diffuse": "./assets/world/textures/wall_1_render_diff.jpg",
+      "normal": "./assets/world/textures/wall_1_render_nor.jpg",
+      "roughness": "./assets/world/textures/wall_1_render_rough.jpg"
+    },
+    "wall_2_concrete": {
+      "diffuse": "./assets/world/textures/wall_2_concrete_diff.jpg",
+      "normal": "./assets/world/textures/wall_2_concrete_nor.jpg",
+      "roughness": "./assets/world/textures/wall_2_concrete_rough.jpg"
+    },
+    "wall_3_coral_stone": {
+      "diffuse": "./assets/world/textures/wall_3_coral_stone_diff.jpg",
+      "normal": "./assets/world/textures/wall_3_coral_stone_nor.jpg",
+      "roughness": "./assets/world/textures/wall_3_coral_stone_rough.jpg"
+    },
+    "wall_4_sand_render": {
+      "diffuse": "./assets/world/textures/wall_4_sand_render_diff.jpg",
+      "normal": "./assets/world/textures/wall_4_sand_render_nor.jpg",
+      "roughness": "./assets/world/textures/wall_4_sand_render_rough.jpg"
+    },
+    "asphalt": {
+      "diffuse": "./assets/world/textures/asphalt_diff.jpg",
+      "normal": "./assets/world/textures/asphalt_nor.jpg",
+      "roughness": "./assets/world/textures/asphalt_rough.jpg"
+    },
+    "sidewalk": {
+      "diffuse": "./assets/world/textures/sidewalk_diff.jpg",
+      "normal": "./assets/world/textures/sidewalk_nor.jpg",
+      "roughness": "./assets/world/textures/sidewalk_rough.jpg"
+    },
+    "sand": {
+      "diffuse": "./assets/world/textures/sand_diff.jpg",
+      "normal": "./assets/world/textures/sand_nor.jpg",
+      "roughness": "./assets/world/textures/sand_rough.jpg"
+    },
+    "grass": {
+      "diffuse": "./assets/world/textures/grass_diff.jpg",
+      "normal": "./assets/world/textures/grass_nor.jpg",
+      "roughness": "./assets/world/textures/grass_rough.jpg"
+    },
+    "corrugated": {
+      "diffuse": "./assets/world/textures/corrugated_diff.jpg",
+      "normal": "./assets/world/textures/corrugated_nor.jpg",
+      "roughness": "./assets/world/textures/corrugated_rough.jpg"
+    },
+    "container": {
+      "diffuse": "./assets/world/textures/container_diff.jpg",
+      "normal": "./assets/world/textures/container_nor.jpg",
+      "roughness": "./assets/world/textures/container_rough.jpg"
+    },
+    "roof_bitumen": {
+      "diffuse": "./assets/world/textures/roof_bitumen_diff.jpg",
+      "normal": "./assets/world/textures/roof_bitumen_nor.jpg",
+      "roughness": "./assets/world/textures/roof_bitumen_rough.jpg"
+    },
+    "palm_bark": {
+      "diffuse": "./assets/world/textures/palm_bark_diff.jpg",
+      "normal": "./assets/world/textures/palm_bark_nor.jpg",
+      "roughness": "./assets/world/textures/palm_bark_rough.jpg"
+    },
+    "metal_dark": {
+      "diffuse": "./assets/world/textures/metal_dark_diff.jpg",
+      "normal": "./assets/world/textures/metal_dark_nor.jpg",
+      "roughness": "./assets/world/textures/metal_dark_rough.jpg"
+    }
+  },
+  "ground": {
+    "path": "./assets/world/ground.glb",
+    "bytes": 4235360,
+    "meshes": [
+      "road",
+      "sidewalk",
+      "curb",
+      "grass",
+      "beach",
+      "water_sea",
+      "water_port",
+      "marks"
+    ]
+  },
+  "shells": {
+    "path": "./assets/world/shells.glb",
+    "bytes": 35468236
+  },
+  "cty1Sample": {
+    "path": "./assets/world/tiles/tile_spawn.cty1",
+    "bytes": 2351740,
+    "verts": 33594,
+    "tris": 16766
+  },
+  "tileSize": 250.0,
+  "tiles": [
+    {
+      "id": "tile_-4_-2",
+      "shellName": "shell_-4_-2",
+      "tx": -4,
+      "ty": -2,
+      "boundsENU": [
+        -887.0,
+        -442.5,
+        -773.0,
+        -252.0
+      ],
+      "maxH": 92.0,
+      "buildingParts": 7,
+      "verts": 8916,
+      "polys": 2236,
+      "full": "./assets/world/tiles/tile_-4_-2.glb",
+      "bytes": 599224,
+      "pinned": false
+    },
+    {
+      "id": "tile_-4_-1",
+      "shellName": "shell_-4_-1",
+      "tx": -4,
+      "ty": -1,
+      "boundsENU": [
+        -887.0,
+        -228.0,
+        -773.0,
+        -12.0
+      ],
+      "maxH": 78.0,
+      "buildingParts": 9,
+      "verts": 10916,
+      "polys": 2738,
+      "full": "./assets/world/tiles/tile_-4_-1.glb",
+      "bytes": 733232,
+      "pinned": false
+    },
+    {
+      "id": "tile_-4_0",
+      "shellName": "shell_-4_0",
+      "tx": -4,
+      "ty": 0,
+      "boundsENU": [
+        -887.0,
+        12.0,
+        -815.22,
+        193.4
+      ],
+      "maxH": 106.0,
+      "buildingParts": 6,
+      "verts": 8884,
+      "polys": 2227,
+      "full": "./assets/world/tiles/tile_-4_0.glb",
+      "bytes": 597056,
+      "pinned": false
+    },
+    {
+      "id": "tile_-3_-2",
+      "shellName": "shell_-3_-2",
+      "tx": -3,
+      "ty": -2,
+      "boundsENU": [
+        -704.33,
+        -468.0,
+        -633.0,
+        -295.42
+      ],
+      "maxH": 64.0,
+      "buildingParts": 6,
+      "verts": 6704,
+      "polys": 1682,
+      "full": "./assets/world/tiles/tile_-3_-2.glb",
+      "bytes": 451020,
+      "pinned": false
+    },
+    {
+      "id": "tile_-3_-1",
+      "shellName": "shell_-3_-1",
+      "tx": -3,
+      "ty": -1,
+      "boundsENU": [
+        -747.0,
+        -228.0,
+        -633.0,
+        -12.0
+      ],
+      "maxH": 106.0,
+      "buildingParts": 9,
+      "verts": 11808,
+      "polys": 2961,
+      "full": "./assets/world/tiles/tile_-3_-1.glb",
+      "bytes": 792984,
+      "pinned": false
+    },
+    {
+      "id": "tile_-3_0",
+      "shellName": "shell_-3_0",
+      "tx": -3,
+      "ty": 0,
+      "boundsENU": [
+        -747.0,
+        12.0,
+        -633.0,
+        228.0
+      ],
+      "maxH": 64.0,
+      "buildingParts": 8,
+      "verts": 7808,
+      "polys": 1960,
+      "full": "./assets/world/tiles/tile_-3_0.glb",
+      "bytes": 524988,
+      "pinned": false
+    },
+    {
+      "id": "tile_-2_-4",
+      "shellName": "shell_-2_-4",
+      "tx": -2,
+      "ty": -4,
+      "boundsENU": [
+        -400.32,
+        -868.95,
+        -235.02,
+        -745.83
+      ],
+      "maxH": 29.0,
+      "buildingParts": 16,
+      "verts": 14812,
+      "polys": 3719,
+      "full": "./assets/world/tiles/tile_-2_-4.glb",
+      "bytes": 994272,
+      "pinned": false
+    },
+    {
+      "id": "tile_-2_-3",
+      "shellName": "shell_-2_-3",
+      "tx": -2,
+      "ty": -3,
+      "boundsENU": [
+        -399.57,
+        -733.08,
+        -245.26,
+        -503.49
+      ],
+      "maxH": 29.0,
+      "buildingParts": 41,
+      "verts": 29900,
+      "polys": 7516,
+      "full": "./assets/world/tiles/tile_-2_-3.glb",
+      "bytes": 2005172,
+      "pinned": false
+    },
+    {
+      "id": "tile_-2_-2",
+      "shellName": "shell_-2_-2",
+      "tx": -2,
+      "ty": -2,
+      "boundsENU": [
+        -407.93,
+        -503.71,
+        -252.55,
+        -244.8
+      ],
+      "maxH": 29.0,
+      "buildingParts": 43,
+      "verts": 40004,
+      "polys": 10044,
+      "full": "./assets/world/tiles/tile_-2_-2.glb",
+      "bytes": 2682140,
+      "pinned": false
+    },
+    {
+      "id": "tile_-2_-1",
+      "shellName": "shell_-2_-1",
+      "tx": -2,
+      "ty": -1,
+      "boundsENU": [
+        -413.31,
+        -255.6,
+        -259.5,
+        1.94
+      ],
+      "maxH": 29.0,
+      "buildingParts": 43,
+      "verts": 38080,
+      "polys": 9563,
+      "full": "./assets/world/tiles/tile_-2_-1.glb",
+      "bytes": 2553236,
+      "pinned": false
+    },
+    {
+      "id": "tile_-2_0",
+      "shellName": "shell_-2_0",
+      "tx": -2,
+      "ty": 0,
+      "boundsENU": [
+        -420.63,
+        -13.31,
+        -264.63,
+        254.62
+      ],
+      "maxH": 29.0,
+      "buildingParts": 38,
+      "verts": 36348,
+      "polys": 9125,
+      "full": "./assets/world/tiles/tile_-2_0.glb",
+      "bytes": 2437188,
+      "pinned": false
+    },
+    {
+      "id": "tile_-2_1",
+      "shellName": "shell_-2_1",
+      "tx": -2,
+      "ty": 1,
+      "boundsENU": [
+        -425.1,
+        246.64,
+        -232.63,
+        478.63
+      ],
+      "maxH": 29.0,
+      "buildingParts": 31,
+      "verts": 36828,
+      "polys": 9238,
+      "full": "./assets/world/tiles/tile_-2_1.glb",
+      "bytes": 2469352,
+      "pinned": false
+    },
+    {
+      "id": "tile_-1_-4",
+      "shellName": "shell_-1_-4",
+      "tx": -1,
+      "ty": -4,
+      "boundsENU": [
+        -269.44,
+        -872.45,
+        16.41,
+        -740.89
+      ],
+      "maxH": 29.0,
+      "buildingParts": 12,
+      "verts": 16420,
+      "polys": 4117,
+      "full": "./assets/world/tiles/tile_-1_-4.glb",
+      "bytes": 1102008,
+      "pinned": false
+    },
+    {
+      "id": "tile_-1_-3",
+      "shellName": "shell_-1_-3",
+      "tx": -1,
+      "ty": -3,
+      "boundsENU": [
+        -242.78,
+        -756.02,
+        18.04,
+        -500.56
+      ],
+      "maxH": 29.0,
+      "buildingParts": 32,
+      "verts": 30780,
+      "polys": 7727,
+      "full": "./assets/world/tiles/tile_-1_-3.glb",
+      "bytes": 2064128,
+      "pinned": false
+    },
+    {
+      "id": "tile_-1_-2",
+      "shellName": "shell_-1_-2",
+      "tx": -1,
+      "ty": -2,
+      "boundsENU": [
+        -250.47,
+        -508.45,
+        11.37,
+        -243.6
+      ],
+      "maxH": 29.0,
+      "buildingParts": 46,
+      "verts": 46932,
+      "polys": 11779,
+      "full": "./assets/world/tiles/tile_-1_-2.glb",
+      "bytes": 3146320,
+      "pinned": false
+    },
+    {
+      "id": "tile_-1_-1",
+      "shellName": "shell_-1_-1",
+      "tx": -1,
+      "ty": -1,
+      "boundsENU": [
+        -258.26,
+        -255.4,
+        17.8,
+        2.76
+      ],
+      "maxH": 29.0,
+      "buildingParts": 43,
+      "verts": 35512,
+      "polys": 8921,
+      "full": "./assets/world/tiles/tile_-1_-1.glb",
+      "bytes": 2381180,
+      "pinned": false
+    },
+    {
+      "id": "tile_-1_0",
+      "shellName": "shell_-1_0",
+      "tx": -1,
+      "ty": 0,
+      "boundsENU": [
+        -266.84,
+        -13.22,
+        20.57,
+        263.55
+      ],
+      "maxH": 29.0,
+      "buildingParts": 41,
+      "verts": 44060,
+      "polys": 11056,
+      "full": "./assets/world/tiles/tile_-1_0.glb",
+      "bytes": 2953892,
+      "pinned": false
+    },
+    {
+      "id": "tile_-1_1",
+      "shellName": "shell_-1_1",
+      "tx": -1,
+      "ty": 1,
+      "boundsENU": [
+        -266.9,
+        253.66,
+        10.57,
+        488.82
+      ],
+      "maxH": 29.0,
+      "buildingParts": 30,
+      "verts": 24520,
+      "polys": 6160,
+      "full": "./assets/world/tiles/tile_-1_1.glb",
+      "bytes": 1644712,
+      "pinned": false
+    },
+    {
+      "id": "tile_-1_2",
+      "shellName": "shell_-1_2",
+      "tx": -1,
+      "ty": 2,
+      "boundsENU": [
+        -173.23,
+        495.15,
+        10.79,
+        553.87
+      ],
+      "maxH": 29.0,
+      "buildingParts": 15,
+      "verts": 10488,
+      "polys": 2637,
+      "full": "./assets/world/tiles/tile_-1_2.glb",
+      "bytes": 704560,
+      "pinned": false
+    },
+    {
+      "id": "tile_0_-4",
+      "shellName": "shell_0_-4",
+      "tx": 0,
+      "ty": -4,
+      "boundsENU": [
+        -20.44,
+        -790.67,
+        72.33,
+        -734.25
+      ],
+      "maxH": 29.0,
+      "buildingParts": 2,
+      "verts": 2760,
+      "polys": 692,
+      "full": "./assets/world/tiles/tile_0_-4.glb",
+      "bytes": 186764,
+      "pinned": false
+    },
+    {
+      "id": "tile_0_-3",
+      "shellName": "shell_0_-3",
+      "tx": 0,
+      "ty": -3,
+      "boundsENU": [
+        -20.12,
+        -734.65,
+        70.76,
+        -496.19
+      ],
+      "maxH": 22.0,
+      "buildingParts": 16,
+      "verts": 18260,
+      "polys": 4581,
+      "full": "./assets/world/tiles/tile_0_-3.glb",
+      "bytes": 1225288,
+      "pinned": false
+    },
+    {
+      "id": "tile_0_-2",
+      "shellName": "shell_0_-2",
+      "tx": 0,
+      "ty": -2,
+      "boundsENU": [
+        -9.79,
+        -497.86,
+        115.46,
+        -225.24
+      ],
+      "maxH": 29.0,
+      "buildingParts": 31,
+      "verts": 33532,
+      "polys": 8414,
+      "full": "./assets/world/tiles/tile_0_-2.glb",
+      "bytes": 2248516,
+      "pinned": true,
+      "cty1": "./assets/world/tiles/tile_spawn.cty1"
+    },
+    {
+      "id": "tile_0_-1",
+      "shellName": "shell_0_-1",
+      "tx": 0,
+      "ty": -1,
+      "boundsENU": [
+        -18.81,
+        -266.25,
+        187.76,
+        5.67
+      ],
+      "maxH": 29.0,
+      "buildingParts": 34,
+      "verts": 50476,
+      "polys": 12653,
+      "full": "./assets/world/tiles/tile_0_-1.glb",
+      "bytes": 3383764,
+      "pinned": false
+    },
+    {
+      "id": "tile_0_0",
+      "shellName": "shell_0_0",
+      "tx": 0,
+      "ty": 0,
+      "boundsENU": [
+        -16.3,
+        -7.39,
+        201.7,
+        260.14
+      ],
+      "maxH": 29.0,
+      "buildingParts": 31,
+      "verts": 42812,
+      "polys": 10734,
+      "full": "./assets/world/tiles/tile_0_0.glb",
+      "bytes": 2870276,
+      "pinned": false
+    },
+    {
+      "id": "tile_0_1",
+      "shellName": "shell_0_1",
+      "tx": 0,
+      "ty": 1,
+      "boundsENU": [
+        11.9,
+        245.91,
+        236.29,
+        498.53
+      ],
+      "maxH": 29.0,
+      "buildingParts": 52,
+      "verts": 54732,
+      "polys": 13735,
+      "full": "./assets/world/tiles/tile_0_1.glb",
+      "bytes": 3668916,
+      "pinned": false
+    },
+    {
+      "id": "tile_0_2",
+      "shellName": "shell_0_2",
+      "tx": 0,
+      "ty": 2,
+      "boundsENU": [
+        37.88,
+        502.21,
+        135.69,
+        555.82
+      ],
+      "maxH": 22.0,
+      "buildingParts": 4,
+      "verts": 4500,
+      "polys": 1129,
+      "full": "./assets/world/tiles/tile_0_2.glb",
+      "bytes": 303348,
+      "pinned": false
+    },
+    {
+      "id": "tile_0_3",
+      "shellName": "shell_0_3",
+      "tx": 0,
+      "ty": 3,
+      "boundsENU": [
+        174.83,
+        942.0,
+        232.33,
+        990.0
+      ],
+      "maxH": 8.0,
+      "buildingParts": 2,
+      "verts": 1728,
+      "polys": 434,
+      "full": "./assets/world/tiles/tile_0_3.glb",
+      "bytes": 117600,
+      "pinned": false
+    },
+    {
+      "id": "tile_0_4",
+      "shellName": "shell_0_4",
+      "tx": 0,
+      "ty": 4,
+      "boundsENU": [
+        174.83,
+        987.0,
+        232.33,
+        1245.0
+      ],
+      "maxH": 8.0,
+      "buildingParts": 8,
+      "verts": 6664,
+      "polys": 1674,
+      "full": "./assets/world/tiles/tile_0_4.glb",
+      "bytes": 448320,
+      "pinned": false
+    },
+    {
+      "id": "tile_0_5",
+      "shellName": "shell_0_5",
+      "tx": 0,
+      "ty": 5,
+      "boundsENU": [
+        174.83,
+        1227.0,
+        232.33,
+        1465.0
+      ],
+      "maxH": 8.0,
+      "buildingParts": 8,
+      "verts": 6560,
+      "polys": 1648,
+      "full": "./assets/world/tiles/tile_0_5.glb",
+      "bytes": 441352,
+      "pinned": false
+    },
+    {
+      "id": "tile_1_1",
+      "shellName": "shell_1_1",
+      "tx": 1,
+      "ty": 1,
+      "boundsENU": [
+        247.54,
+        284.5,
+        265.18,
+        298.8
+      ],
+      "maxH": 11.5,
+      "buildingParts": 1,
+      "verts": 656,
+      "polys": 165,
+      "full": "./assets/world/tiles/tile_1_1.glb",
+      "bytes": 45776,
+      "pinned": false
+    }
+  ],
+  "heroes": [
+    {
+      "id": 17,
+      "name": "Hotel Lumen",
+      "district": "Sunbreak",
+      "centerENU": [
+        -4.92,
+        -238.16
+      ],
+      "height": 29.0
+    },
+    {
+      "id": 19,
+      "name": "Hotel Lumen",
+      "district": "Sunbreak",
+      "centerENU": [
+        166.88,
+        -246.92
+      ],
+      "height": 8.0
+    },
+    {
+      "id": 441,
+      "name": "Hotel Lumen",
+      "district": "Sunbreak",
+      "centerENU": [
+        -130.79,
+        291.18
+      ],
+      "height": 29.0
+    },
+    {
+      "id": 464,
+      "name": "Hotel Lumen",
+      "district": "Sunbreak",
+      "centerENU": [
+        -347.14,
+        -679.98
+      ],
+      "height": 18.5
+    },
+    {
+      "id": 467,
+      "name": "Hotel Lumen",
+      "district": "Sunbreak",
+      "centerENU": [
+        -261.28,
+        -754.71
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 468,
+      "name": "Hotel Lumen",
+      "district": "Sunbreak",
+      "centerENU": [
+        -261.28,
+        -754.71
+      ],
+      "height": 18.5
+    },
+    {
+      "id": 478,
+      "name": "Hotel Lumen",
+      "district": "Sunbreak",
+      "centerENU": [
+        -408.72,
+        131.03
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 496,
+      "name": "Hotel Lumen",
+      "district": "Sunbreak",
+      "centerENU": [
+        -248.81,
+        302.57
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 507,
+      "name": "Hotel Lumen",
+      "district": "Sunbreak",
+      "centerENU": [
+        -359.99,
+        238.79
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 603,
+      "name": "Alignment Partners",
+      "district": "Meridian",
+      "centerENU": [
+        -643.0,
+        -456.0
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 604,
+      "name": "Alignment Partners",
+      "district": "Meridian",
+      "centerENU": [
+        -643.0,
+        -382.0
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 608,
+      "name": "Meridian One",
+      "district": "Meridian",
+      "centerENU": [
+        -694.99,
+        -173.71
+      ],
+      "height": 67.5
+    },
+    {
+      "id": 609,
+      "name": "Meridian One",
+      "district": "Meridian",
+      "centerENU": [
+        -694.99,
+        -173.71
+      ],
+      "height": 78.0
+    },
+    {
+      "id": 610,
+      "name": "Bayline Financial",
+      "district": "Meridian",
+      "centerENU": [
+        -641.0,
+        -214.0
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 611,
+      "name": "Alignment Partners",
+      "district": "Meridian",
+      "centerENU": [
+        -643.0,
+        -144.0
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 612,
+      "name": "Alignment Partners",
+      "district": "Meridian",
+      "centerENU": [
+        -688.84,
+        -52.48
+      ],
+      "height": 106.0
+    },
+    {
+      "id": 613,
+      "name": "Bayline Financial",
+      "district": "Meridian",
+      "centerENU": [
+        -739.0,
+        -94.0
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 614,
+      "name": "Bayline Financial",
+      "district": "Meridian",
+      "centerENU": [
+        -737.0,
+        -22.0
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 617,
+      "name": "Alignment Partners",
+      "district": "Meridian",
+      "centerENU": [
+        -684.84,
+        63.84
+      ],
+      "height": 50.0
+    },
+    {
+      "id": 622,
+      "name": "Alignment Partners",
+      "district": "Meridian",
+      "centerENU": [
+        -737.0,
+        144.0
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 625,
+      "name": "Bayline Financial",
+      "district": "Meridian",
+      "centerENU": [
+        -830.42,
+        -428.5
+      ],
+      "height": 50.0
+    },
+    {
+      "id": 626,
+      "name": "Bayline Financial",
+      "district": "Meridian",
+      "centerENU": [
+        -783.0,
+        -384.0
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 627,
+      "name": "Bayline Financial",
+      "district": "Meridian",
+      "centerENU": [
+        -830.83,
+        -297.77
+      ],
+      "height": 74.5
+    },
+    {
+      "id": 628,
+      "name": "Bayline Financial",
+      "district": "Meridian",
+      "centerENU": [
+        -830.83,
+        -297.77
+      ],
+      "height": 92.0
+    },
+    {
+      "id": 630,
+      "name": "Context Tower",
+      "district": "Meridian",
+      "centerENU": [
+        -781.0,
+        -334.0
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 631,
+      "name": "Bayline Financial",
+      "district": "Meridian",
+      "centerENU": [
+        -783.0,
+        -266.0
+      ],
+      "height": 15.0
+    },
+    {
+      "id": 637,
+      "name": "Token Trust",
+      "district": "Meridian",
+      "centerENU": [
+        -824.21,
+        -68.46
+      ],
+      "height": 78.0
+    },
+    {
+      "id": 645,
+      "name": "Context Tower",
+      "district": "Meridian",
+      "centerENU": [
+        -831.22,
+        177.4
+      ],
+      "height": 88.5
+    },
+    {
+      "id": 646,
+      "name": "Context Tower",
+      "district": "Meridian",
+      "centerENU": [
+        -831.22,
+        177.4
+      ],
+      "height": 106.0
+    }
+  ],
+  "props": {
+    "placements": "./assets/world/placements.json",
+    "placementBytes": 248082,
+    "counts": {
+      "street_lamp": 576,
+      "traffic_signal": 20,
+      "palm_tall": 1769,
+      "palm_mid": 995,
+      "bench": 88,
+      "hydrant": 75,
+      "trash_bin": 81,
+      "bus_shelter": 7,
+      "lifeguard_tower": 6,
+      "helipad": 2,
+      "shipping_container": 0,
+      "roof_ac": 220
+    },
+    "models": {
+      "palm_tall": {
+        "file": "./assets/world/props/palm_tall.glb",
+        "bytes": 827264,
+        "triangles": 920
+      },
+      "palm_mid": {
+        "file": "./assets/world/props/palm_mid.glb",
+        "bytes": 825880,
+        "triangles": 880
+      },
+      "street_lamp": {
+        "file": "./assets/world/props/street_lamp.glb",
+        "bytes": 6260,
+        "triangles": 180
+      },
+      "traffic_signal": {
+        "file": "./assets/world/props/traffic_signal.glb",
+        "bytes": 28884,
+        "triangles": 1288
+      },
+      "bench": {
+        "file": "./assets/world/props/bench.glb",
+        "bytes": 5324,
+        "triangles": 156
+      },
+      "hydrant": {
+        "file": "./assets/world/props/hydrant.glb",
+        "bytes": 6804,
+        "triangles": 256
+      },
+      "trash_bin": {
+        "file": "./assets/world/props/trash_bin.glb",
+        "bytes": 3048,
+        "triangles": 104
+      },
+      "bus_shelter": {
+        "file": "./assets/world/props/bus_shelter.glb",
+        "bytes": 4140,
+        "triangles": 72
+      },
+      "lifeguard_tower": {
+        "file": "./assets/world/props/lifeguard_tower.glb",
+        "bytes": 11028,
+        "triangles": 312
+      },
+      "helipad": {
+        "file": "./assets/world/props/helipad.glb",
+        "bytes": 22776,
+        "triangles": 1024
+      },
+      "shipping_container": {
+        "file": "./assets/world/props/shipping_container.glb",
+        "bytes": 188176,
+        "triangles": 12
+      },
+      "roof_ac": {
+        "file": "./assets/world/props/roof_ac.glb",
+        "bytes": 4112,
+        "triangles": 116
+      }
+    }
+  }
+}

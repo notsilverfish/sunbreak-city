@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "coordinateFrame": {
+    "forwardAxis": "+X",
+    "upAxis": "+Y",
+    "rightAxis": "+Z",
+    "origin": "firing_hand_grip_center",
+    "units": "metres"
+  },
+  "weapons": {
+    "pistol": {
+      "id": "pistol",
+      "file": "./assets/weapons/pistol.glb",
+      "label": "9mm Striker Pistol",
+      "sizeKB": 24.5,
+      "frame": {
+        "forward": "+X",
+        "up": "+Y",
+        "right": "+Z",
+        "origin": "grip_center"
+      },
+      "anchors": {
+        "muzzle": [
+          0.1565,
+          0.062,
+          0.0
+        ],
+        "ejection_port": [
+          0.057,
+          0.065,
+          0.011
+        ],
+        "eject_dir": [
+          -0.15,
+          0.6,
+          0.78
+        ],
+        "support_hand": [
+          0.006,
+          -0.014,
+          -0.017
+        ],
+        "sight_height": 0.077
+      },
+      "movingPart": {
+        "node": "slide",
+        "axis": "-X",
+        "travel": 0.043
+      },
+      "nodes": [
+        "receiver",
+        "slide",
+        "magazine",
+        "trigger",
+        "muzzle",
+        "ejection_port",
+        "support_hand"
+      ]
+    },
+    "rifle": {
+      "id": "rifle",
+      "file": "./assets/weapons/rifle.glb",
+      "label": "5.56 Tactical Carbine",
+      "sizeKB": 39.3,
+      "frame": {
+        "forward": "+X",
+        "up": "+Y",
+        "right": "+Z",
+        "origin": "grip_center"
+      },
+      "anchors": {
+        "muzzle": [
+          0.55,
+          0.09,
+          0.0
+        ],
+        "ejection_port": [
+          0.104,
+          0.09,
+          0.016
+        ],
+        "eject_dir": [
+          0.25,
+          0.3,
+          0.92
+        ],
+        "support_hand": [
+          0.3,
+          0.07,
+          0.0
+        ],
+        "stock": [
+          -0.258,
+          0.064,
+          0.0
+        ],
+        "sight_height": 0.1438
+      },
+      "movingPart": {
+        "node": "bolt",
+        "axis": "-X",
+        "travel": 0.095
+      },
+      "nodes": [
+        "receiver",
+        "bolt",
+        "magazine",
+        "trigger",
+        "muzzle",
+        "ejection_port",
+        "support_hand",
+        "stock"
+      ]
+    },
+    "shotgun": {
+      "id": "shotgun",
+      "file": "./assets/weapons/shotgun.glb",
+      "label": "12-Gauge Pump Shotgun",
+      "sizeKB": 2050.8,
+      "frame": {
+        "forward": "+X",
+        "up": "+Y",
+        "right": "+Z",
+        "origin": "grip_center"
+      },
+      "anchors": {
+        "muzzle": [
+          0.655,
+          0.048,
+          0.0
+        ],
+        "ejection_port": [
+          0.152,
+          0.047,
+          0.02
+        ],
+        "eject_dir": [
+          0.1,
+          0.35,
+          0.93
+        ],
+        "support_hand": [
+          0.39,
+          0.019,
+          0.0
+        ],
+        "stock": [
+          -0.3,
+          -0.034,
+          0.0
+        ],
+        "sight_height": 0.062
+      },
+      "movingPart": {
+        "node": "pump",
+        "axis": "-X",
+        "travel": 0.11
+      },
+      "nodes": [
+        "receiver",
+        "pump",
+        "magazine",
+        "trigger",
+        "muzzle",
+        "ejection_port",
+        "support_hand",
+        "stock"
+      ]
+    },
+    "smg": {
+      "id": "smg",
+      "file": "./assets/weapons/smg.glb",
+      "label": "Compact 9mm SMG",
+      "sizeKB": 20.0,
+      "frame": {
+        "forward": "+X",
+        "up": "+Y",
+        "right": "+Z",
+        "origin": "grip_center"
+      },
+      "anchors": {
+        "muzzle": [
+          0.25,
+          0.078,
+          0.0
+        ],
+        "ejection_port": [
+          0.098,
+          0.08,
+          0.019
+        ],
+        "eject_dir": [
+          0.1,
+          0.45,
+          0.89
+        ],
+        "support_hand": [
+          0.17,
+          0.056,
+          0.0
+        ],
+        "stock": [
+          -0.163,
+          0.07,
+          0.0
+        ],
+        "sight_height": 0.1235
+      },
+      "movingPart": {
+        "node": "bolt",
+        "axis": "-X",
+        "travel": 0.05
+      },
+      "nodes": [
+        "receiver",
+        "bolt",
+        "magazine",
+        "trigger",
+        "muzzle",
+        "ejection_port",
+        "support_hand",
+        "stock"
+      ]
+    }
+  }
+}

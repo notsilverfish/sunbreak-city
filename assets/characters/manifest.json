@@ -1,0 +1,1320 @@
+{
+  "version": 1,
+  "coordinateSystem": {
+    "forwardAxis": "+Z",
+    "upAxis": "+Y",
+    "leftAxis": "+X",
+    "facingYawOffsetRad": -1.5707963267948966,
+    "feetOnGroundY": 0.0
+  },
+  "rigContract": {
+    "boneCount": 22,
+    "bones": [
+      "hips",
+      "spine",
+      "chest",
+      "chest2",
+      "neck",
+      "head",
+      "clavicle_l",
+      "upper_arm_l",
+      "forearm_l",
+      "hand_l",
+      "clavicle_r",
+      "upper_arm_r",
+      "forearm_r",
+      "hand_r",
+      "thigh_l",
+      "shin_l",
+      "foot_l",
+      "toe_l",
+      "thigh_r",
+      "shin_r",
+      "foot_r",
+      "toe_r"
+    ],
+    "weaponSocketBone": "weapon_socket",
+    "weaponSocketParent": "hand_r",
+    "maxInfluences": 4
+  },
+  "characters": {
+    "player": {
+      "id": "player",
+      "role": "player",
+      "label": "Sunbreak Protagonist (Athletic Adult Male)",
+      "file": "player.glb",
+      "sizeBytes": 1717620,
+      "heightMeters": 1.767,
+      "hipsHeightMeters": 0.941,
+      "vertices": 14884,
+      "triangles": 28840,
+      "bones": [
+        "hips",
+        "spine",
+        "chest",
+        "chest2",
+        "neck",
+        "head",
+        "clavicle_l",
+        "upper_arm_l",
+        "forearm_l",
+        "hand_l",
+        "clavicle_r",
+        "upper_arm_r",
+        "forearm_r",
+        "hand_r",
+        "thigh_l",
+        "shin_l",
+        "foot_l",
+        "toe_l",
+        "thigh_r",
+        "shin_r",
+        "foot_r",
+        "toe_r"
+      ],
+      "weaponSocket": "weapon_socket",
+      "clips": {
+        "idle": {
+          "duration": 2.0333,
+          "fps": 30.0,
+          "frames": 61,
+          "loop": true,
+          "capturedSpeed": 0.007,
+          "cmuSource": "CMU 111_28 (Natural upright standing idle (eyes forward))"
+        },
+        "walk": {
+          "duration": 1.2667,
+          "fps": 30.0,
+          "frames": 38,
+          "loop": true,
+          "capturedSpeed": 1.45,
+          "cmuSource": "CMU 07_01 (Natural walk cycle)"
+        },
+        "walk_brisk": {
+          "duration": 1.1333,
+          "fps": 30.0,
+          "frames": 34,
+          "loop": true,
+          "capturedSpeed": 1.75,
+          "cmuSource": "CMU 07_12 (Brisk coastal walk cycle)"
+        },
+        "jog": {
+          "duration": 0.8667,
+          "fps": 30.0,
+          "frames": 26,
+          "loop": true,
+          "capturedSpeed": 3.6,
+          "cmuSource": "CMU 02_03 (Jog / light run cycle)"
+        },
+        "run": {
+          "duration": 0.7667,
+          "fps": 30.0,
+          "frames": 23,
+          "loop": true,
+          "capturedSpeed": 5.0,
+          "cmuSource": "CMU 09_01 (Sprint / fast run cycle)"
+        },
+        "jump": {
+          "duration": 1.2333,
+          "fps": 30.0,
+          "frames": 38,
+          "loop": false,
+          "capturedSpeed": 0.978,
+          "cmuSource": "CMU 13_11 (Forward jump crouch-launch-land)"
+        },
+        "fall": {
+          "duration": 0.4333,
+          "fps": 30.0,
+          "frames": 13,
+          "loop": true,
+          "capturedSpeed": 1.285,
+          "cmuSource": "CMU 13_11 (Mid-air falling loop)"
+        },
+        "climb": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.163,
+          "cmuSource": "CMU 13_33 (Climbing / vaulting cycle)"
+        },
+        "punch": {
+          "duration": 1.1667,
+          "fps": 30.0,
+          "frames": 36,
+          "loop": false,
+          "capturedSpeed": 0.108,
+          "cmuSource": "CMU 143_23 (Melee punch strike)"
+        },
+        "aim_pistol": {
+          "duration": 1.2,
+          "fps": 30.0,
+          "frames": 36,
+          "loop": true,
+          "capturedSpeed": 0.05,
+          "cmuSource": "CMU 79_96 (Two-handed pistol aim & fire stance)"
+        },
+        "aim_rifle": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.071,
+          "cmuSource": "CMU 80_03 (Shouldered rifle aim & fire stance)"
+        },
+        "enter_car": {
+          "duration": 1.4,
+          "fps": 30.0,
+          "frames": 43,
+          "loop": false,
+          "capturedSpeed": 0.206,
+          "cmuSource": "CMU 143_18 (Entering vehicle seat)"
+        },
+        "exit_car": {
+          "duration": 1.4,
+          "fps": 30.0,
+          "frames": 43,
+          "loop": false,
+          "capturedSpeed": 0.292,
+          "cmuSource": "CMU 143_18 (Exiting vehicle seat)"
+        },
+        "drive": {
+          "duration": 1.7,
+          "fps": 30.0,
+          "frames": 51,
+          "loop": true,
+          "capturedSpeed": 0.0,
+          "cmuSource": "CMU 114_05 (seated) + CMU 79_76 (driving)"
+        },
+        "motorcycle": {
+          "duration": 0.2333,
+          "fps": 60.0,
+          "frames": 14,
+          "loop": true,
+          "capturedSpeed": 0.014,
+          "cmuSource": "CMU 140_05 (Motorcycle riding posture)"
+        },
+        "hands_up": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.266,
+          "cmuSource": "CMU 142_16 (Surrender hands-up posture)"
+        },
+        "hit_stagger": {
+          "duration": 1.1667,
+          "fps": 30.0,
+          "frames": 36,
+          "loop": false,
+          "capturedSpeed": 0.508,
+          "cmuSource": "CMU 91_26 (Non-lethal hit stagger)"
+        },
+        "death_fall": {
+          "duration": 1.3333,
+          "fps": 30.0,
+          "frames": 41,
+          "loop": false,
+          "capturedSpeed": 0.209,
+          "cmuSource": "CMU 90_18 (Collapse to ground)"
+        }
+      }
+    },
+    "police_officer": {
+      "id": "police_officer",
+      "role": "police",
+      "label": "Sunbreak PD Patrol Officer",
+      "file": "police_officer.glb",
+      "sizeBytes": 1749388,
+      "heightMeters": 1.829,
+      "hipsHeightMeters": 0.981,
+      "vertices": 19609,
+      "triangles": 37926,
+      "bones": [
+        "hips",
+        "spine",
+        "chest",
+        "chest2",
+        "neck",
+        "head",
+        "clavicle_l",
+        "upper_arm_l",
+        "forearm_l",
+        "hand_l",
+        "clavicle_r",
+        "upper_arm_r",
+        "forearm_r",
+        "hand_r",
+        "thigh_l",
+        "shin_l",
+        "foot_l",
+        "toe_l",
+        "thigh_r",
+        "shin_r",
+        "foot_r",
+        "toe_r"
+      ],
+      "weaponSocket": "weapon_socket",
+      "clips": {
+        "idle": {
+          "duration": 2.0333,
+          "fps": 30.0,
+          "frames": 61,
+          "loop": true,
+          "capturedSpeed": 0.007,
+          "cmuSource": "CMU 111_28 (Natural upright standing idle (eyes forward))"
+        },
+        "walk": {
+          "duration": 1.2667,
+          "fps": 30.0,
+          "frames": 38,
+          "loop": true,
+          "capturedSpeed": 1.45,
+          "cmuSource": "CMU 07_01 (Natural walk cycle)"
+        },
+        "run": {
+          "duration": 0.7667,
+          "fps": 30.0,
+          "frames": 23,
+          "loop": true,
+          "capturedSpeed": 5.0,
+          "cmuSource": "CMU 09_01 (Sprint / fast run cycle)"
+        },
+        "aim_pistol": {
+          "duration": 1.2,
+          "fps": 30.0,
+          "frames": 36,
+          "loop": true,
+          "capturedSpeed": 0.05,
+          "cmuSource": "CMU 79_96 (Two-handed pistol aim & fire stance)"
+        },
+        "aim_rifle": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.071,
+          "cmuSource": "CMU 80_03 (Shouldered rifle aim & fire stance)"
+        },
+        "shoot": {
+          "duration": 1.2,
+          "fps": 30.0,
+          "frames": 36,
+          "loop": true,
+          "capturedSpeed": 0.05,
+          "cmuSource": "CMU 79_96 (Steady aimed firing stance)"
+        },
+        "arrest": {
+          "duration": 1.1667,
+          "fps": 30.0,
+          "frames": 36,
+          "loop": false,
+          "capturedSpeed": 0.05,
+          "cmuSource": "CMU 79_96 (Officer challenge / arrest stance)"
+        },
+        "hit_stagger": {
+          "duration": 1.1667,
+          "fps": 30.0,
+          "frames": 36,
+          "loop": false,
+          "capturedSpeed": 0.508,
+          "cmuSource": "CMU 91_26 (Non-lethal hit stagger)"
+        },
+        "death_fall": {
+          "duration": 1.3333,
+          "fps": 30.0,
+          "frames": 41,
+          "loop": false,
+          "capturedSpeed": 0.209,
+          "cmuSource": "CMU 90_18 (Collapse to ground)"
+        }
+      }
+    },
+    "medic": {
+      "id": "medic",
+      "role": "medic",
+      "label": "Sunbreak EMS Paramedic",
+      "file": "medic.glb",
+      "sizeBytes": 1770848,
+      "heightMeters": 1.688,
+      "hipsHeightMeters": 0.87,
+      "vertices": 21652,
+      "triangles": 40438,
+      "bones": [
+        "hips",
+        "spine",
+        "chest",
+        "chest2",
+        "neck",
+        "head",
+        "clavicle_l",
+        "upper_arm_l",
+        "forearm_l",
+        "hand_l",
+        "clavicle_r",
+        "upper_arm_r",
+        "forearm_r",
+        "hand_r",
+        "thigh_l",
+        "shin_l",
+        "foot_l",
+        "toe_l",
+        "thigh_r",
+        "shin_r",
+        "foot_r",
+        "toe_r"
+      ],
+      "weaponSocket": null,
+      "clips": {
+        "idle": {
+          "duration": 2.0333,
+          "fps": 30.0,
+          "frames": 61,
+          "loop": true,
+          "capturedSpeed": 0.007,
+          "cmuSource": "CMU 111_28 (Natural upright standing idle (eyes forward))"
+        },
+        "walk": {
+          "duration": 1.2667,
+          "fps": 30.0,
+          "frames": 38,
+          "loop": true,
+          "capturedSpeed": 1.45,
+          "cmuSource": "CMU 07_01 (Natural walk cycle)"
+        },
+        "run": {
+          "duration": 0.7667,
+          "fps": 30.0,
+          "frames": 23,
+          "loop": true,
+          "capturedSpeed": 5.0,
+          "cmuSource": "CMU 09_01 (Sprint / fast run cycle)"
+        },
+        "kneel_revive": {
+          "duration": 2.0333,
+          "fps": 30.0,
+          "frames": 61,
+          "loop": true,
+          "capturedSpeed": 0.223,
+          "cmuSource": "CMU 77_08 (Paramedic kneeling & tending)"
+        }
+      }
+    },
+    "ped_01": {
+      "id": "ped_01",
+      "role": "pedestrian",
+      "label": "Sunbreak Beach Coastal Woman (Beachwear)",
+      "file": "ped_01.glb",
+      "sizeBytes": 1563948,
+      "heightMeters": 1.517,
+      "hipsHeightMeters": 0.79,
+      "vertices": 16737,
+      "triangles": 30800,
+      "bones": [
+        "hips",
+        "spine",
+        "chest",
+        "chest2",
+        "neck",
+        "head",
+        "clavicle_l",
+        "upper_arm_l",
+        "forearm_l",
+        "hand_l",
+        "clavicle_r",
+        "upper_arm_r",
+        "forearm_r",
+        "hand_r",
+        "thigh_l",
+        "shin_l",
+        "foot_l",
+        "toe_l",
+        "thigh_r",
+        "shin_r",
+        "foot_r",
+        "toe_r"
+      ],
+      "weaponSocket": null,
+      "clips": {
+        "idle": {
+          "duration": 2.0333,
+          "fps": 30.0,
+          "frames": 61,
+          "loop": true,
+          "capturedSpeed": 0.007,
+          "cmuSource": "CMU 111_28 (Natural upright standing idle (eyes forward))"
+        },
+        "walk": {
+          "duration": 1.2667,
+          "fps": 30.0,
+          "frames": 38,
+          "loop": true,
+          "capturedSpeed": 1.45,
+          "cmuSource": "CMU 07_01 (Natural walk cycle)"
+        },
+        "jog": {
+          "duration": 0.8667,
+          "fps": 30.0,
+          "frames": 26,
+          "loop": true,
+          "capturedSpeed": 3.6,
+          "cmuSource": "CMU 02_03 (Jog / light run cycle)"
+        },
+        "panic_run": {
+          "duration": 0.7667,
+          "fps": 30.0,
+          "frames": 23,
+          "loop": true,
+          "capturedSpeed": 4.6,
+          "cmuSource": "CMU 09_01 (Panicked fleeing run)"
+        },
+        "duck": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.132,
+          "cmuSource": "CMU 139_09 (Startled ducking reaction)"
+        },
+        "cower": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.132,
+          "cmuSource": "CMU 77_09 (Protective cowering crouch)"
+        },
+        "hit_stagger": {
+          "duration": 1.1667,
+          "fps": 30.0,
+          "frames": 36,
+          "loop": false,
+          "capturedSpeed": 0.508,
+          "cmuSource": "CMU 91_26 (Non-lethal hit stagger)"
+        },
+        "death_fall": {
+          "duration": 1.3333,
+          "fps": 30.0,
+          "frames": 41,
+          "loop": false,
+          "capturedSpeed": 0.209,
+          "cmuSource": "CMU 90_18 (Collapse to ground)"
+        },
+        "seated": {
+          "duration": 1.7,
+          "fps": 30.0,
+          "frames": 51,
+          "loop": true,
+          "capturedSpeed": 0.024,
+          "cmuSource": "CMU 114_05 (Seated posture)"
+        }
+      }
+    },
+    "ped_02": {
+      "id": "ped_02",
+      "role": "pedestrian",
+      "label": "Sunbreak Beach Casual Man",
+      "file": "ped_02.glb",
+      "sizeBytes": 1614092,
+      "heightMeters": 1.797,
+      "hipsHeightMeters": 0.95,
+      "vertices": 16558,
+      "triangles": 30300,
+      "bones": [
+        "hips",
+        "spine",
+        "chest",
+        "chest2",
+        "neck",
+        "head",
+        "clavicle_l",
+        "upper_arm_l",
+        "forearm_l",
+        "hand_l",
+        "clavicle_r",
+        "upper_arm_r",
+        "forearm_r",
+        "hand_r",
+        "thigh_l",
+        "shin_l",
+        "foot_l",
+        "toe_l",
+        "thigh_r",
+        "shin_r",
+        "foot_r",
+        "toe_r"
+      ],
+      "weaponSocket": null,
+      "clips": {
+        "idle": {
+          "duration": 2.0333,
+          "fps": 30.0,
+          "frames": 61,
+          "loop": true,
+          "capturedSpeed": 0.007,
+          "cmuSource": "CMU 111_28 (Natural upright standing idle (eyes forward))"
+        },
+        "walk": {
+          "duration": 1.2667,
+          "fps": 30.0,
+          "frames": 38,
+          "loop": true,
+          "capturedSpeed": 1.45,
+          "cmuSource": "CMU 07_01 (Natural walk cycle)"
+        },
+        "jog": {
+          "duration": 0.8667,
+          "fps": 30.0,
+          "frames": 26,
+          "loop": true,
+          "capturedSpeed": 3.6,
+          "cmuSource": "CMU 02_03 (Jog / light run cycle)"
+        },
+        "panic_run": {
+          "duration": 0.7667,
+          "fps": 30.0,
+          "frames": 23,
+          "loop": true,
+          "capturedSpeed": 4.6,
+          "cmuSource": "CMU 09_01 (Panicked fleeing run)"
+        },
+        "duck": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.132,
+          "cmuSource": "CMU 139_09 (Startled ducking reaction)"
+        },
+        "cower": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.132,
+          "cmuSource": "CMU 77_09 (Protective cowering crouch)"
+        },
+        "hit_stagger": {
+          "duration": 1.1667,
+          "fps": 30.0,
+          "frames": 36,
+          "loop": false,
+          "capturedSpeed": 0.508,
+          "cmuSource": "CMU 91_26 (Non-lethal hit stagger)"
+        },
+        "death_fall": {
+          "duration": 1.3333,
+          "fps": 30.0,
+          "frames": 41,
+          "loop": false,
+          "capturedSpeed": 0.209,
+          "cmuSource": "CMU 90_18 (Collapse to ground)"
+        },
+        "seated": {
+          "duration": 1.7,
+          "fps": 30.0,
+          "frames": 51,
+          "loop": true,
+          "capturedSpeed": 0.024,
+          "cmuSource": "CMU 114_05 (Seated posture)"
+        }
+      }
+    },
+    "ped_03": {
+      "id": "ped_03",
+      "role": "pedestrian",
+      "label": "Meridian Downtown Businesswoman",
+      "file": "ped_03.glb",
+      "sizeBytes": 1600972,
+      "heightMeters": 1.514,
+      "hipsHeightMeters": 0.78,
+      "vertices": 17927,
+      "triangles": 33312,
+      "bones": [
+        "hips",
+        "spine",
+        "chest",
+        "chest2",
+        "neck",
+        "head",
+        "clavicle_l",
+        "upper_arm_l",
+        "forearm_l",
+        "hand_l",
+        "clavicle_r",
+        "upper_arm_r",
+        "forearm_r",
+        "hand_r",
+        "thigh_l",
+        "shin_l",
+        "foot_l",
+        "toe_l",
+        "thigh_r",
+        "shin_r",
+        "foot_r",
+        "toe_r"
+      ],
+      "weaponSocket": null,
+      "clips": {
+        "idle": {
+          "duration": 2.0333,
+          "fps": 30.0,
+          "frames": 61,
+          "loop": true,
+          "capturedSpeed": 0.007,
+          "cmuSource": "CMU 111_28 (Natural upright standing idle (eyes forward))"
+        },
+        "walk": {
+          "duration": 1.2667,
+          "fps": 30.0,
+          "frames": 38,
+          "loop": true,
+          "capturedSpeed": 1.45,
+          "cmuSource": "CMU 07_01 (Natural walk cycle)"
+        },
+        "jog": {
+          "duration": 0.8667,
+          "fps": 30.0,
+          "frames": 26,
+          "loop": true,
+          "capturedSpeed": 3.6,
+          "cmuSource": "CMU 02_03 (Jog / light run cycle)"
+        },
+        "panic_run": {
+          "duration": 0.7667,
+          "fps": 30.0,
+          "frames": 23,
+          "loop": true,
+          "capturedSpeed": 4.6,
+          "cmuSource": "CMU 09_01 (Panicked fleeing run)"
+        },
+        "duck": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.132,
+          "cmuSource": "CMU 139_09 (Startled ducking reaction)"
+        },
+        "cower": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.132,
+          "cmuSource": "CMU 77_09 (Protective cowering crouch)"
+        },
+        "hit_stagger": {
+          "duration": 1.1667,
+          "fps": 30.0,
+          "frames": 36,
+          "loop": false,
+          "capturedSpeed": 0.508,
+          "cmuSource": "CMU 91_26 (Non-lethal hit stagger)"
+        },
+        "death_fall": {
+          "duration": 1.3333,
+          "fps": 30.0,
+          "frames": 41,
+          "loop": false,
+          "capturedSpeed": 0.209,
+          "cmuSource": "CMU 90_18 (Collapse to ground)"
+        },
+        "seated": {
+          "duration": 1.7,
+          "fps": 30.0,
+          "frames": 51,
+          "loop": true,
+          "capturedSpeed": 0.024,
+          "cmuSource": "CMU 114_05 (Seated posture)"
+        }
+      }
+    },
+    "ped_04": {
+      "id": "ped_04",
+      "role": "pedestrian",
+      "label": "Meridian Downtown Businessman",
+      "file": "ped_04.glb",
+      "sizeBytes": 1828064,
+      "heightMeters": 1.817,
+      "hipsHeightMeters": 0.986,
+      "vertices": 20863,
+      "triangles": 38606,
+      "bones": [
+        "hips",
+        "spine",
+        "chest",
+        "chest2",
+        "neck",
+        "head",
+        "clavicle_l",
+        "upper_arm_l",
+        "forearm_l",
+        "hand_l",
+        "clavicle_r",
+        "upper_arm_r",
+        "forearm_r",
+        "hand_r",
+        "thigh_l",
+        "shin_l",
+        "foot_l",
+        "toe_l",
+        "thigh_r",
+        "shin_r",
+        "foot_r",
+        "toe_r"
+      ],
+      "weaponSocket": null,
+      "clips": {
+        "idle": {
+          "duration": 2.0333,
+          "fps": 30.0,
+          "frames": 61,
+          "loop": true,
+          "capturedSpeed": 0.007,
+          "cmuSource": "CMU 111_28 (Natural upright standing idle (eyes forward))"
+        },
+        "walk": {
+          "duration": 1.2667,
+          "fps": 30.0,
+          "frames": 38,
+          "loop": true,
+          "capturedSpeed": 1.45,
+          "cmuSource": "CMU 07_01 (Natural walk cycle)"
+        },
+        "jog": {
+          "duration": 0.8667,
+          "fps": 30.0,
+          "frames": 26,
+          "loop": true,
+          "capturedSpeed": 3.6,
+          "cmuSource": "CMU 02_03 (Jog / light run cycle)"
+        },
+        "panic_run": {
+          "duration": 0.7667,
+          "fps": 30.0,
+          "frames": 23,
+          "loop": true,
+          "capturedSpeed": 4.6,
+          "cmuSource": "CMU 09_01 (Panicked fleeing run)"
+        },
+        "duck": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.132,
+          "cmuSource": "CMU 139_09 (Startled ducking reaction)"
+        },
+        "cower": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.132,
+          "cmuSource": "CMU 77_09 (Protective cowering crouch)"
+        },
+        "hit_stagger": {
+          "duration": 1.1667,
+          "fps": 30.0,
+          "frames": 36,
+          "loop": false,
+          "capturedSpeed": 0.508,
+          "cmuSource": "CMU 91_26 (Non-lethal hit stagger)"
+        },
+        "death_fall": {
+          "duration": 1.3333,
+          "fps": 30.0,
+          "frames": 41,
+          "loop": false,
+          "capturedSpeed": 0.209,
+          "cmuSource": "CMU 90_18 (Collapse to ground)"
+        },
+        "seated": {
+          "duration": 1.7,
+          "fps": 30.0,
+          "frames": 51,
+          "loop": true,
+          "capturedSpeed": 0.024,
+          "cmuSource": "CMU 114_05 (Seated posture)"
+        }
+      }
+    },
+    "ped_05": {
+      "id": "ped_05",
+      "role": "pedestrian",
+      "label": "Coastal Casual Woman (Shorts)",
+      "file": "ped_05.glb",
+      "sizeBytes": 1594840,
+      "heightMeters": 1.591,
+      "hipsHeightMeters": 0.826,
+      "vertices": 17441,
+      "triangles": 31880,
+      "bones": [
+        "hips",
+        "spine",
+        "chest",
+        "chest2",
+        "neck",
+        "head",
+        "clavicle_l",
+        "upper_arm_l",
+        "forearm_l",
+        "hand_l",
+        "clavicle_r",
+        "upper_arm_r",
+        "forearm_r",
+        "hand_r",
+        "thigh_l",
+        "shin_l",
+        "foot_l",
+        "toe_l",
+        "thigh_r",
+        "shin_r",
+        "foot_r",
+        "toe_r"
+      ],
+      "weaponSocket": null,
+      "clips": {
+        "idle": {
+          "duration": 2.0333,
+          "fps": 30.0,
+          "frames": 61,
+          "loop": true,
+          "capturedSpeed": 0.007,
+          "cmuSource": "CMU 111_28 (Natural upright standing idle (eyes forward))"
+        },
+        "walk": {
+          "duration": 1.2667,
+          "fps": 30.0,
+          "frames": 38,
+          "loop": true,
+          "capturedSpeed": 1.45,
+          "cmuSource": "CMU 07_01 (Natural walk cycle)"
+        },
+        "jog": {
+          "duration": 0.8667,
+          "fps": 30.0,
+          "frames": 26,
+          "loop": true,
+          "capturedSpeed": 3.6,
+          "cmuSource": "CMU 02_03 (Jog / light run cycle)"
+        },
+        "panic_run": {
+          "duration": 0.7667,
+          "fps": 30.0,
+          "frames": 23,
+          "loop": true,
+          "capturedSpeed": 4.6,
+          "cmuSource": "CMU 09_01 (Panicked fleeing run)"
+        },
+        "duck": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.132,
+          "cmuSource": "CMU 139_09 (Startled ducking reaction)"
+        },
+        "cower": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.132,
+          "cmuSource": "CMU 77_09 (Protective cowering crouch)"
+        },
+        "hit_stagger": {
+          "duration": 1.1667,
+          "fps": 30.0,
+          "frames": 36,
+          "loop": false,
+          "capturedSpeed": 0.508,
+          "cmuSource": "CMU 91_26 (Non-lethal hit stagger)"
+        },
+        "death_fall": {
+          "duration": 1.3333,
+          "fps": 30.0,
+          "frames": 41,
+          "loop": false,
+          "capturedSpeed": 0.209,
+          "cmuSource": "CMU 90_18 (Collapse to ground)"
+        },
+        "seated": {
+          "duration": 1.7,
+          "fps": 30.0,
+          "frames": 51,
+          "loop": true,
+          "capturedSpeed": 0.024,
+          "cmuSource": "CMU 114_05 (Seated posture)"
+        }
+      }
+    },
+    "ped_06": {
+      "id": "ped_06",
+      "role": "pedestrian",
+      "label": "Port Calusa Dock Worker",
+      "file": "ped_06.glb",
+      "sizeBytes": 1478608,
+      "heightMeters": 1.825,
+      "hipsHeightMeters": 0.952,
+      "vertices": 15366,
+      "triangles": 29800,
+      "bones": [
+        "hips",
+        "spine",
+        "chest",
+        "chest2",
+        "neck",
+        "head",
+        "clavicle_l",
+        "upper_arm_l",
+        "forearm_l",
+        "hand_l",
+        "clavicle_r",
+        "upper_arm_r",
+        "forearm_r",
+        "hand_r",
+        "thigh_l",
+        "shin_l",
+        "foot_l",
+        "toe_l",
+        "thigh_r",
+        "shin_r",
+        "foot_r",
+        "toe_r"
+      ],
+      "weaponSocket": null,
+      "clips": {
+        "idle": {
+          "duration": 2.0333,
+          "fps": 30.0,
+          "frames": 61,
+          "loop": true,
+          "capturedSpeed": 0.007,
+          "cmuSource": "CMU 111_28 (Natural upright standing idle (eyes forward))"
+        },
+        "walk": {
+          "duration": 1.2667,
+          "fps": 30.0,
+          "frames": 38,
+          "loop": true,
+          "capturedSpeed": 1.45,
+          "cmuSource": "CMU 07_01 (Natural walk cycle)"
+        },
+        "jog": {
+          "duration": 0.8667,
+          "fps": 30.0,
+          "frames": 26,
+          "loop": true,
+          "capturedSpeed": 3.6,
+          "cmuSource": "CMU 02_03 (Jog / light run cycle)"
+        },
+        "panic_run": {
+          "duration": 0.7667,
+          "fps": 30.0,
+          "frames": 23,
+          "loop": true,
+          "capturedSpeed": 4.6,
+          "cmuSource": "CMU 09_01 (Panicked fleeing run)"
+        },
+        "duck": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.132,
+          "cmuSource": "CMU 139_09 (Startled ducking reaction)"
+        },
+        "cower": {
+          "duration": 1.5333,
+          "fps": 30.0,
+          "frames": 46,
+          "loop": true,
+          "capturedSpeed": 0.132,
+          "cmuSource": "CMU 77_09 (Protective cowering crouch)"
+        },
+        "hit_stagger": {
+          "duration": 1.1667,
+          "fps": 30.0,
+          "frames": 36,
+          "loop": false,
+          "capturedSpeed": 0.508,
+          "cmuSource": "CMU 91_26 (Non-lethal hit stagger)"
+        },
+        "death_fall": {
+          "duration": 1.3333,
+          "fps": 30.0,
+          "frames": 41,
+          "loop": false,
+          "capturedSpeed": 0.209,
+          "cmuSource": "CMU 90_18 (Collapse to ground)"
+        },
+        "seated": {
+          "duration": 1.7,
+          "fps": 30.0,
+          "frames": 51,
+          "loop": true,
+          "capturedSpeed": 0.024,
+          "cmuSource": "CMU 114_05 (Seated posture)"
+        }
+      }
+    }
+  },
+  "pedestrianIds": [
+    "ped_01",
+    "ped_02",
+    "ped_03",
+    "ped_04",
+    "ped_05",
+    "ped_06"
+  ],
+  "crowd": {
+    "format": "RGBA16F",
+    "dtype": "float16",
+    "textureFile": "crowd/crowd_anim.bin",
+    "sizeBytes": 959904,
+    "width": 303,
+    "height": 396,
+    "boneCount": 22,
+    "rowsPerBone": 3,
+    "rowsPerChar": 66,
+    "bones": [
+      "hips",
+      "spine",
+      "chest",
+      "chest2",
+      "neck",
+      "head",
+      "clavicle_l",
+      "upper_arm_l",
+      "forearm_l",
+      "hand_l",
+      "clavicle_r",
+      "upper_arm_r",
+      "forearm_r",
+      "hand_r",
+      "thigh_l",
+      "shin_l",
+      "foot_l",
+      "toe_l",
+      "thigh_r",
+      "shin_r",
+      "foot_r",
+      "toe_r"
+    ],
+    "vertexColorEncoding": {
+      "r": "topTintMask",
+      "g": "bottomTintMask",
+      "b": "hairTintMask",
+      "a": "bakedAO"
+    },
+    "chars": [
+      {
+        "index": 0,
+        "id": "ped_01",
+        "rowBase": 0
+      },
+      {
+        "index": 1,
+        "id": "ped_02",
+        "rowBase": 66
+      },
+      {
+        "index": 2,
+        "id": "ped_03",
+        "rowBase": 132
+      },
+      {
+        "index": 3,
+        "id": "ped_04",
+        "rowBase": 198
+      },
+      {
+        "index": 4,
+        "id": "ped_05",
+        "rowBase": 264
+      },
+      {
+        "index": 5,
+        "id": "ped_06",
+        "rowBase": 330
+      }
+    ],
+    "clips": {
+      "idle": {
+        "startCol": 0,
+        "frameCount": 41,
+        "totalCols": 42,
+        "fps": 20.0,
+        "duration": 2.0333,
+        "loop": true,
+        "capturedSpeed": 0.007
+      },
+      "walk": {
+        "startCol": 42,
+        "frameCount": 38,
+        "totalCols": 39,
+        "fps": 30.0,
+        "duration": 1.2667,
+        "loop": true,
+        "capturedSpeed": 1.45
+      },
+      "jog": {
+        "startCol": 81,
+        "frameCount": 26,
+        "totalCols": 27,
+        "fps": 30.0,
+        "duration": 0.8667,
+        "loop": true,
+        "capturedSpeed": 3.6
+      },
+      "panic_run": {
+        "startCol": 108,
+        "frameCount": 23,
+        "totalCols": 24,
+        "fps": 30.0,
+        "duration": 0.7667,
+        "loop": true,
+        "capturedSpeed": 4.6
+      },
+      "duck": {
+        "startCol": 132,
+        "frameCount": 46,
+        "totalCols": 47,
+        "fps": 30.0,
+        "duration": 1.5333,
+        "loop": true,
+        "capturedSpeed": 0.132
+      },
+      "cower": {
+        "startCol": 179,
+        "frameCount": 46,
+        "totalCols": 47,
+        "fps": 30.0,
+        "duration": 1.5333,
+        "loop": true,
+        "capturedSpeed": 0.132
+      },
+      "hit_fall": {
+        "startCol": 226,
+        "frameCount": 41,
+        "totalCols": 42,
+        "fps": 30.0,
+        "duration": 1.3667,
+        "loop": false,
+        "capturedSpeed": 0.209
+      },
+      "seated": {
+        "startCol": 268,
+        "frameCount": 34,
+        "totalCols": 35,
+        "fps": 20.0,
+        "duration": 1.7,
+        "loop": true,
+        "capturedSpeed": 0.024
+      }
+    },
+    "lods": {
+      "near": {
+        "file": "crowd/crowd_near.glb",
+        "sizeBytes": 3578528,
+        "maxBoneInfluences": 4,
+        "meshes": {
+          "ped_01": {
+            "vertices": 5659,
+            "triangles": 11588
+          },
+          "ped_02": {
+            "vertices": 8932,
+            "triangles": 16880
+          },
+          "ped_03": {
+            "vertices": 5915,
+            "triangles": 13077
+          },
+          "ped_04": {
+            "vertices": 9790,
+            "triangles": 19401
+          },
+          "ped_05": {
+            "vertices": 7034,
+            "triangles": 14649
+          },
+          "ped_06": {
+            "vertices": 7384,
+            "triangles": 15078
+          }
+        },
+        "maxDistanceMeters": 20.0
+      },
+      "mid": {
+        "file": "crowd/crowd_mid.glb",
+        "sizeBytes": 1415928,
+        "maxBoneInfluences": 2,
+        "meshes": {
+          "ped_01": {
+            "vertices": 1932,
+            "triangles": 4094
+          },
+          "ped_02": {
+            "vertices": 3829,
+            "triangles": 8172
+          },
+          "ped_03": {
+            "vertices": 2068,
+            "triangles": 4819
+          },
+          "ped_04": {
+            "vertices": 3830,
+            "triangles": 8196
+          },
+          "ped_05": {
+            "vertices": 2558,
+            "triangles": 5681
+          },
+          "ped_06": {
+            "vertices": 3306,
+            "triangles": 6959
+          }
+        },
+        "maxDistanceMeters": 62.0,
+        "clusterMeters": 0.04
+      },
+      "far": {
+        "file": "crowd/crowd_far.glb",
+        "sizeBytes": 407500,
+        "maxBoneInfluences": 1,
+        "meshes": {
+          "ped_01": {
+            "vertices": 533,
+            "triangles": 1156
+          },
+          "ped_02": {
+            "vertices": 1036,
+            "triangles": 2632
+          },
+          "ped_03": {
+            "vertices": 555,
+            "triangles": 1331
+          },
+          "ped_04": {
+            "vertices": 1048,
+            "triangles": 2346
+          },
+          "ped_05": {
+            "vertices": 715,
+            "triangles": 1747
+          },
+          "ped_06": {
+            "vertices": 1022,
+            "triangles": 2317
+          }
+        },
+        "maxDistanceMeters": 235.0,
+        "clusterMeters": 0.085,
+        "shadowCasterMaxDistanceMeters": 62.0
+      }
+    }
+  }
+}
